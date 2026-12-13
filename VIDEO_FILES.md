@@ -39,4 +39,14 @@ Folder: [02 Understanding Mobile Device Fragmentation](https://drive.google.com/
 
 ## Lesson 03: How to Build a Risk-Based Device Testing Matrix
 
-Files will be added here.
+Folder: [03 How to Build a Risk-Based Device Testing Matrix](https://drive.google.com/drive/folders/1xFwLQUhvaywEdhoEtme9BcfJXvv-8F6n)
+
+- [Final](https://drive.google.com/drive/folders/1uHqa69V3br8c5R4tuYSJkjoFdXC1eiIh): the finished video `03-risk-based-device-matrix-playable.mp4` and the captions `03-risk-based-device-matrix.srt` and `03-risk-based-device-matrix.vtt`.
+- [Raw](https://drive.google.com/drive/folders/1EBw-Dl-6lWvjaDpw1u5BVR24N9ymLnah):
+  - `raw-voice-part1-main.zip` to `raw-voice-part4-logs-and-scripts.zip`: the per-paragraph voiceover takes, turn text, word timestamps and voice logs.
+  - `narration.wav` and `narration-raw.wav`, stored as byte pieces because each file is large. `raw-voice-README.txt` explains how to join them and gives their checksums.
+  - `raw-boards-and-frames.zip`: slide HTML, slide layers and rendered segments.
+  - `raw-editor-captures.zip`: editor captures and the editor workspace files shown in them.
+  - `raw-emulator-evidence-part1-recording-F3.zip` to `raw-emulator-evidence-part3-screenshots-logs-and-notes.zip`: emulator recordings, screenshots, UI dumps, result XML, logs and the feasibility checks. `raw-emulator-evidence-README.txt` explains what each part holds.
+  - `raw-storyboard.zip`: storyboard boards, frames and contact sheets.
+  - `raw-scripts-and-qc.zip`: teaching scripts, review notes, QC.md, HANDOFF.md, QC frames and build scripts.
