@@ -1,0 +1,11 @@
+<resources>
+    <item type="id" name="network_title"/>
+    <item type="id" name="network_base_url"/>
+    <item type="id" name="network_timeout_ms"/>
+    <item type="id" name="network_place_order"/>
+    <item type="id" name="network_use_request_key"/>
+    <item type="id" name="network_status"/>
+    <item type="id" name="network_retry"/>
+    <item type="id" name="network_order_count"/>
+    <item type="id" name="network_refresh_count"/>
+</resources>
