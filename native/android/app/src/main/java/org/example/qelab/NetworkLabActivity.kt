@@ -70,8 +70,8 @@ class NetworkLabActivity : Activity() {
         }
         p.addView(useKeyView)
 
-        statusView = proofLine(p, R.id.network_status, "Request status", "Idle", minLines = 2)
-        countView = proofLine(p, R.id.network_order_count, "Orders on server", "Orders on server: not fetched", minLines = 1)
+        statusView = proofLine(p, R.id.network_status, "Request status", "Idle", lines = 2)
+        countView = proofLine(p, R.id.network_order_count, "Orders on server", "Orders on server: not fetched", lines = 1)
 
         placeView = action(p, R.id.network_place_order, "Place order") { submit(newAttempt = true) }
         retryView = action(p, R.id.network_retry, "Retry") { submit(newAttempt = false) }
@@ -101,16 +101,25 @@ class NetworkLabActivity : Activity() {
         ident: Int,
         description: String,
         value: String,
-        minLines: Int
+        lines: Int
     ): TextView = TextView(this).apply {
         id = ident
         text = value
         contentDescription = description
         textSize = 20f
         setTextColor(INK)
-        this.minLines = minLines
-        maxLines = 2
+        setLines(lines)
+        maxLines = lines
         ellipsize = TextUtils.TruncateAt.END
+        if (lines == 1) {
+            setSingleLine()
+        }
+        val fm = paint.fontMetricsInt
+        val linePx = (fm.bottom - fm.top).coerceAtLeast(textSize.toInt())
+        val extra = if (includeFontPadding) (linePx * 0.25f).toInt() else 0
+        val h = (linePx + extra) * lines
+        minHeight = h
+        maxHeight = h
         p.addView(this)
     }
 
@@ -214,7 +223,7 @@ class NetworkLabActivity : Activity() {
         countView.text = if (count.count != null) {
             "Orders on server: ${count.count}"
         } else {
-            "Orders on server: unavailable (${count.error ?: "unknown"})"
+            "Orders on server: unavailable"
         }
     }
 

@@ -173,6 +173,14 @@ class NetworkLabTest {
         waitMatch(R.id.network_order_count, withText("Orders on server: 4"))
     }
 
+    @Test
+    fun refreshCount_whenServerDown_showsUnavailable() {
+        pointAtServer()
+        server.shutdown()
+        onView(withId(R.id.network_refresh_count)).perform(click())
+        waitMatch(R.id.network_order_count, withText("Orders on server: unavailable"))
+    }
+
     private fun pointAtServer() {
         val url = server.url("/").toString().trimEnd('/')
         onView(withId(R.id.network_base_url)).perform(replaceText(url), closeSoftKeyboard())
