@@ -1,9 +1,13 @@
 package org.example.qelab
 
 import org.json.JSONObject
-import java.io.IOException
+import java.net.ConnectException
 import java.net.HttpURLConnection
+import java.net.NoRouteToHostException
+import java.net.ProtocolException
+import java.net.SocketException
 import java.net.SocketTimeoutException
+import java.net.UnknownHostException
 import java.net.URL
 import java.nio.charset.StandardCharsets
 
@@ -27,12 +31,8 @@ class OrderClient(private val baseUrl: String, private val timeoutMs: Int) {
             conn.doOutput = true
             conn.outputStream.use { it.write(body.toByteArray(StandardCharsets.UTF_8)) }
             readOrder(conn)
-        } catch (e: SocketTimeoutException) {
-            Outcome.TimedOut
-        } catch (e: IOException) {
-            Outcome.Failed(e.message ?: "I/O error")
         } catch (e: Exception) {
-            Outcome.Failed(e.message ?: e.javaClass.simpleName)
+            mapFailure(e)
         }
     }
 
@@ -47,10 +47,12 @@ class OrderClient(private val baseUrl: String, private val timeoutMs: Int) {
             } else {
                 CountOutcome(null, "HTTP $code")
             }
-        } catch (e: SocketTimeoutException) {
-            CountOutcome(null, "timed out")
         } catch (e: Exception) {
-            CountOutcome(null, e.message ?: e.javaClass.simpleName)
+            when (val outcome = mapFailure(e)) {
+                Outcome.TimedOut -> CountOutcome(null, "timed out")
+                is Outcome.Failed -> CountOutcome(null, outcome.reason)
+                is Outcome.Success -> CountOutcome(null, "request failed")
+            }
         }
     }
 
@@ -68,11 +70,16 @@ class OrderClient(private val baseUrl: String, private val timeoutMs: Int) {
     private fun readOrder(conn: HttpURLConnection): Outcome {
         val code = try {
             conn.responseCode
-        } catch (e: SocketTimeoutException) {
+        } catch (e: Exception) {
             conn.disconnect()
-            return Outcome.TimedOut
+            return mapFailure(e)
         }
-        val text = streamText(conn, code)
+        val text = try {
+            streamText(conn, code)
+        } catch (e: Exception) {
+            conn.disconnect()
+            return mapFailure(e)
+        }
         conn.disconnect()
         if (code in 200..299) {
             val id = JSONObject(text).getString("id")
@@ -84,5 +91,79 @@ class OrderClient(private val baseUrl: String, private val timeoutMs: Int) {
     private fun streamText(conn: HttpURLConnection, code: Int): String {
         val stream = if (code in 200..299) conn.inputStream else conn.errorStream
         return stream?.bufferedReader(StandardCharsets.UTF_8)?.use { it.readText() }.orEmpty()
+    }
+
+    companion object {
+        fun mapFailure(error: Throwable): Outcome {
+            if (isTimeout(error)) return Outcome.TimedOut
+            val blob = failureBlob(error)
+            if (isDropped(error, blob)) return Outcome.Failed("connection dropped")
+            if (isUnreachable(error, blob)) return Outcome.Failed("cannot reach server")
+            return Outcome.Failed("request failed")
+        }
+
+        private fun isTimeout(error: Throwable): Boolean {
+            var cur: Throwable? = error
+            while (cur != null) {
+                if (cur is SocketTimeoutException) return true
+                val msg = (cur.message ?: "").lowercase()
+                if (msg.contains("timeout") || msg.contains("timed out")) return true
+                cur = cur.cause
+            }
+            return false
+        }
+
+        private fun isDropped(error: Throwable, blob: String): Boolean {
+            if (error is ProtocolException || causeIs<ProtocolException>(error)) return true
+            return blob.contains("unexpected end of stream")
+                || blob.contains("connection reset")
+                || blob.contains("connection abort")
+                || blob.contains("broken pipe")
+                || blob.contains("connection closed")
+                || blob.contains("failed to receive")
+                || blob.contains("software caused connection")
+                || (error is SocketException && (blob.contains("reset") || blob.contains("pipe")))
+        }
+
+        private fun isUnreachable(error: Throwable, blob: String): Boolean {
+            if (error is ConnectException
+                || error is UnknownHostException
+                || error is NoRouteToHostException
+                || causeIs<ConnectException>(error)
+                || causeIs<UnknownHostException>(error)
+                || causeIs<NoRouteToHostException>(error)
+            ) {
+                return true
+            }
+            return blob.contains("failed to connect")
+                || blob.contains("unable to resolve")
+                || blob.contains("unknown host")
+                || blob.contains("network is unreachable")
+                || blob.contains("no address associated")
+                || blob.contains("connection refused")
+                || blob.contains("econnrefused")
+                || blob.contains("enetunreach")
+                || blob.contains("ehostunreach")
+        }
+
+        private fun failureBlob(error: Throwable): String {
+            val parts = ArrayList<String>()
+            var cur: Throwable? = error
+            while (cur != null) {
+                cur.message?.let { parts.add(it) }
+                parts.add(cur.javaClass.simpleName)
+                cur = cur.cause
+            }
+            return parts.joinToString(" ").lowercase()
+        }
+
+        private inline fun <reified T> causeIs(error: Throwable): Boolean {
+            var cur: Throwable? = error.cause
+            while (cur != null) {
+                if (cur is T) return true
+                cur = cur.cause
+            }
+            return false
+        }
     }
 }

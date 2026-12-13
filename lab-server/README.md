@@ -20,6 +20,15 @@ Optional flags:
 python3 lab-server/server.py --host 127.0.0.1 --port 8080
 ```
 
+Per-request lines go to stdout by default (method, path, whether `Idempotency-Key` was present, stored or replayed, order id). Example:
+
+```
+POST /orders key=no stored id=ord-1
+POST /orders key=yes replayed id=ord-1
+```
+
+Pass `--quiet` to turn that off. `--log` is accepted and is the default.
+
 Leave this process running while you use the Network lab screen.
 
 ## Endpoints
@@ -88,11 +97,11 @@ curl -s -X POST http://127.0.0.1:8080/reset
 curl -s -X POST http://127.0.0.1:8080/fault -H 'Content-Type: application/json' -d '{"drop_reply":true}'
 ```
 
-Place order once. The status line should show a failure. The order still exists on the server. Retry without a request key creates a second order; retry with the same request key does not.
+Place order once. The status line should show `Failed: connection dropped`. The order still exists on the server. Retry without a request key creates a second order; retry with the same request key does not.
 
 ## Shape the emulator network
 
-These commands change the emulator, not a real radio. They are not a full cellular simulation. Use them as extra texture around the deterministic `/fault` controls; do not treat the values as measured app performance.
+On a tested emulator, `adb emu network delay` and `adb emu network speed` were accepted by the console but did not visibly affect traffic to `10.0.2.2`. Use `POST /fault` for a deterministic delay or dropped reply. Airplane mode did cut the route.
 
 ```sh
 adb emu network speed gsm
@@ -103,7 +112,7 @@ adb shell cmd connectivity airplane-mode enable
 adb shell cmd connectivity airplane-mode disable
 ```
 
-`adb emu` talks to the emulator console of the running AVD. Airplane mode is a device setting (`cmd connectivity`). After airplane mode, `GET /orders` should fail until connectivity is restored.
+`adb emu` talks to the emulator console of the running AVD. Airplane mode is a device setting (`cmd connectivity`). After airplane mode, Place order should show `Failed: cannot reach server` until connectivity is restored.
 
 Named `network speed` and `network delay` profiles are documented with the [Android emulator console](https://developer.android.com/studio/run/emulator-console). Do not quote throughput or latency numbers unless you measured them on your machine.
 

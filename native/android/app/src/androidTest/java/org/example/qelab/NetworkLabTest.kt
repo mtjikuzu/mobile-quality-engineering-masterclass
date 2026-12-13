@@ -15,6 +15,7 @@ import okhttp3.mockwebserver.Dispatcher
 import okhttp3.mockwebserver.MockResponse
 import okhttp3.mockwebserver.MockWebServer
 import okhttp3.mockwebserver.RecordedRequest
+import okhttp3.mockwebserver.SocketPolicy
 import org.hamcrest.Matcher
 import org.hamcrest.Matchers.containsString
 import org.junit.After
@@ -45,6 +46,7 @@ class NetworkLabTest {
     private val stored = AtomicInteger(0)
     private val postsSeen = AtomicInteger(0)
     private val postDelayMs = AtomicInteger(0)
+    private val dropReply = java.util.concurrent.atomic.AtomicBoolean(false)
     private val keys = java.util.concurrent.ConcurrentHashMap<String, String>()
 
     @Before
@@ -52,6 +54,7 @@ class NetworkLabTest {
         stored.set(0)
         postsSeen.set(0)
         postDelayMs.set(0)
+        dropReply.set(false)
         keys.clear()
         server = MockWebServer()
         server.dispatcher = object : Dispatcher() {
@@ -74,6 +77,9 @@ class NetworkLabTest {
                             if (!key.isNullOrBlank()) keys[key] = created
                             created
                         }
+                    }
+                    if (dropReply.getAndSet(false)) {
+                        return MockResponse().setSocketPolicy(SocketPolicy.DISCONNECT_AFTER_REQUEST)
                     }
                     val delay = postDelayMs.get()
                     val response = MockResponse()
@@ -147,6 +153,16 @@ class NetworkLabTest {
         val second = posts[1].getHeader("Idempotency-Key")
         assertNotNull(first)
         assertEquals(first, second)
+    }
+
+    @Test
+    fun droppedReply_showsConnectionDropped() {
+        dropReply.set(true)
+        pointAtServer()
+        onView(withId(R.id.network_place_order)).perform(click())
+        waitPosts(1)
+        waitMatch(R.id.network_status, withText("Failed: connection dropped"))
+        waitMatch(R.id.network_order_count, withText("Orders on server: 1"))
     }
 
     @Test

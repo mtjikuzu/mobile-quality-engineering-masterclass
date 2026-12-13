@@ -2,7 +2,9 @@
 """Unit tests for the in-memory lab order server."""
 from __future__ import annotations
 
+import contextlib
 import http.client
+import io
 import json
 import threading
 import time
@@ -119,6 +121,20 @@ class LabServerTests(unittest.TestCase):
         worker.join()
         self.assertEqual(listing["count"], 1)
         self.assertEqual(listing["orders"][0]["item"], "pending")
+
+    def test_logs_store_and_replay_line(self) -> None:
+        self.httpd.RequestHandlerClass.request_log = True
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            self._request("POST", "/orders", {"item": "lab-widget"}, {"Idempotency-Key": "order-1"})
+            self._request("POST", "/orders", {"item": "lab-widget"}, {"Idempotency-Key": "order-1"})
+        text = buf.getvalue()
+        stored = server.format_order_log(key=True, created=True, order_id="ord-1")
+        replayed = server.format_order_log(key=True, created=False, order_id="ord-1")
+        self.assertEqual(stored, "POST /orders key=yes stored id=ord-1")
+        self.assertEqual(replayed, "POST /orders key=yes replayed id=ord-1")
+        self.assertIn(stored, text)
+        self.assertIn(replayed, text)
 
     def test_get_orders_does_not_consume_fault(self) -> None:
         self._request("POST", "/fault", {"delay_ms": 150})
