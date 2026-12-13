@@ -25,7 +25,17 @@ Folder: [01 Why Mobile Testing Differs](https://drive.google.com/drive/folders/1
 
 ## Lesson 02: Understanding Mobile Device Fragmentation
 
-Files will be added here.
+Folder: [02 Understanding Mobile Device Fragmentation](https://drive.google.com/drive/folders/1Egiu7hKDQb41EkQEjG_mk-Qksh44xMhw)
+
+- [Final](https://drive.google.com/drive/folders/1dB2iAU4ewmv_V48uwr-EX-L0zbTDnTtx): the finished video `02-mobile-device-fragmentation-playable.mp4`, the captions `02-mobile-device-fragmentation.srt` and `02-mobile-device-fragmentation.vtt`, and the checklist resource `02-fragmentation-lab-checklist.md` and `02-fragmentation-lab-checklist.pdf`.
+- [Raw](https://drive.google.com/drive/folders/1scc5PcAfFJ9ERdurflp0fBiNWbnetyvR):
+  - `raw-voice-part1-main.zip` to `raw-voice-part4-logs-and-scripts.zip`: the per-paragraph voiceover takes, turn text, word timestamps and voice logs.
+  - `narration.wav` and `narration-raw.wav`, stored as byte pieces because each file is large. `raw-voice-README.txt` explains how to join them and gives their checksums.
+  - `raw-boards-and-frames.zip`: slide HTML, slide layers and rendered segments.
+  - `raw-editor-captures.zip`: editor captures and the editor workspace files shown in them.
+  - `raw-emulator-evidence.zip`: emulator screenshots, UI dumps, logs and the feasibility checks.
+  - `raw-storyboard.zip`: storyboard boards, frames and contact sheets.
+  - `raw-scripts-and-qc.zip`: teaching scripts, review notes, QC.md, HANDOFF.md, QC frames and build scripts.
 
 ## Lesson 03: How to Build a Risk-Based Device Testing Matrix
 
