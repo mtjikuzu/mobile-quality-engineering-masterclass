@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "exit_status": 0,
+    "stdout": "background position 0\nreturn position 0\npreserved: False\n",
+    "stderr": "",
+    "python": "3.13.5"
+  }
+]

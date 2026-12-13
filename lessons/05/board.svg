@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">How Appium Works: Architecture Explained</text><g transform="translate(511.64 155.00) scale(1.9477)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 334.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-334.2 435.2,-334.2 435.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M309,-309C309,-309 124,-309 124,-309 118,-309 112,-303 112,-297 112,-297 112,-279 112,-279 112,-273 118,-267 124,-267 124,-267 309,-267 309,-267 315,-267 321,-273 321,-279 321,-279 321,-297 321,-297 321,-303 315,-309 309,-309"/>
+<text text-anchor="middle" x="216.5" y="-283.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Test code and client</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M285,-220C285,-220 148,-220 148,-220 142,-220 136,-214 136,-208 136,-208 136,-190 136,-190 136,-184 142,-178 148,-178 148,-178 285,-178 285,-178 291,-178 297,-184 297,-190 297,-190 297,-208 297,-208 297,-214 291,-220 285,-220"/>
+<text text-anchor="middle" x="216.5" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Appium server</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M216.5,-266.82C216.5,-255.4 216.5,-240.94 216.5,-228.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="219.3,-228.07 216.5,-220.07 213.7,-228.07 219.3,-228.07"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M201,-131C201,-131 12,-131 12,-131 6,-131 0,-125 0,-119 0,-119 0,-101 0,-101 0,-95 6,-89 12,-89 12,-89 201,-89 201,-89 207,-89 213,-95 213,-101 213,-101 213,-119 213,-119 213,-125 207,-131 201,-131"/>
+<text text-anchor="middle" x="106.5" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">UiAutomator2 driver</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M190.99,-177.82C175.3,-165.41 155.07,-149.41 138.33,-136.18"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="139.89,-133.84 131.87,-131.07 136.41,-138.23 139.89,-133.84"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M398,-131C398,-131 255,-131 255,-131 249,-131 243,-125 243,-119 243,-119 243,-101 243,-101 243,-95 249,-89 255,-89 255,-89 398,-89 398,-89 404,-89 410,-95 410,-101 410,-101 410,-119 410,-119 410,-125 404,-131 398,-131"/>
+<text text-anchor="middle" x="326.5" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">XCUITest driver</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M242.01,-177.82C257.7,-165.41 277.93,-149.41 294.67,-136.18"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="296.59,-138.23 301.13,-131.07 293.11,-133.84 296.59,-138.23"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M163,-42C163,-42 50,-42 50,-42 44,-42 38,-36 38,-30 38,-30 38,-12 38,-12 38,-6 44,0 50,0 50,0 163,0 163,0 169,0 175,-6 175,-12 175,-12 175,-30 175,-30 175,-36 169,-42 163,-42"/>
+<text text-anchor="middle" x="106.5" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Android app</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M106.5,-88.82C106.5,-77.4 106.5,-62.94 106.5,-50.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="109.3,-50.07 106.5,-42.07 103.7,-50.07 109.3,-50.07"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M364,-42C364,-42 289,-42 289,-42 283,-42 277,-36 277,-30 277,-30 277,-12 277,-12 277,-6 283,0 289,0 289,0 364,0 364,0 370,0 376,-6 376,-12 376,-12 376,-30 376,-30 376,-36 370,-42 364,-42"/>
+<text text-anchor="middle" x="326.5" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">iOS app</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n3&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M326.5,-88.82C326.5,-77.4 326.5,-62.94 326.5,-50.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="329.3,-50.07 326.5,-42.07 323.7,-50.07 329.3,-50.07"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

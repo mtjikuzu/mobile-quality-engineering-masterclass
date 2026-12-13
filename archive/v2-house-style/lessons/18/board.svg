@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">How to Make Your Automated Test Suite Faster</text><g transform="translate(740.26 155.00) scale(1.3026)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 512.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-512.2 312.2,-512.2 312.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M275,-487C275,-487 111,-487 111,-487 105,-487 99,-481 99,-475 99,-475 99,-457 99,-457 99,-451 105,-445 111,-445 111,-445 275,-445 275,-445 281,-445 287,-451 287,-457 287,-457 287,-475 287,-475 287,-481 281,-487 275,-487"/>
+<text text-anchor="middle" x="193" y="-461.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Measure baseline</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M199.5,-398C199.5,-398 56.5,-398 56.5,-398 50.5,-398 44.5,-392 44.5,-386 44.5,-386 44.5,-368 44.5,-368 44.5,-362 50.5,-356 56.5,-356 56.5,-356 199.5,-356 199.5,-356 205.5,-356 211.5,-362 211.5,-368 211.5,-368 211.5,-386 211.5,-386 211.5,-392 205.5,-398 199.5,-398"/>
+<text text-anchor="middle" x="128" y="-372.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Find bottleneck</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M177.92,-444.82C168.98,-432.85 157.54,-417.54 147.87,-404.59"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="150.03,-402.8 142.99,-398.07 145.54,-406.15 150.03,-402.8"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M185,-309C185,-309 47,-309 47,-309 41,-309 35,-303 35,-297 35,-297 35,-279 35,-279 35,-273 41,-267 47,-267 47,-267 185,-267 185,-267 191,-267 197,-273 197,-279 197,-279 197,-297 197,-297 197,-303 191,-309 185,-309"/>
+<text text-anchor="middle" x="116" y="-283.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Remove waste</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M125.22,-355.82C123.63,-344.29 121.61,-329.66 119.87,-317.03"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="122.64,-316.61 118.77,-309.07 117.09,-317.38 122.64,-316.61"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M206,-220C206,-220 12,-220 12,-220 6,-220 0,-214 0,-208 0,-208 0,-190 0,-190 0,-184 6,-178 12,-178 12,-178 206,-178 206,-178 212,-178 218,-184 218,-190 218,-190 218,-208 218,-208 218,-214 212,-220 206,-220"/>
+<text text-anchor="middle" x="109" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Right&#45;size test levels</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M114.38,-266.82C113.46,-255.4 112.29,-240.94 111.28,-228.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="114.05,-227.82 110.61,-220.07 108.47,-228.27 114.05,-227.82"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M194.5,-131C194.5,-131 47.5,-131 47.5,-131 41.5,-131 35.5,-125 35.5,-119 35.5,-119 35.5,-101 35.5,-101 35.5,-95 41.5,-89 47.5,-89 47.5,-89 194.5,-89 194.5,-89 200.5,-89 206.5,-95 206.5,-101 206.5,-101 206.5,-119 206.5,-119 206.5,-125 200.5,-131 194.5,-131"/>
+<text text-anchor="middle" x="121" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Shard if needed</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M111.78,-177.82C113.37,-166.29 115.39,-151.66 117.13,-139.03"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="119.91,-139.38 118.23,-131.07 114.36,-138.61 119.91,-139.38"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M256,-42C256,-42 118,-42 118,-42 112,-42 106,-36 106,-30 106,-30 106,-12 106,-12 106,-6 112,0 118,0 118,0 256,0 256,0 262,0 268,-6 268,-12 268,-12 268,-30 268,-30 268,-36 262,-42 256,-42"/>
+<text text-anchor="middle" x="187" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Measure again</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M136.31,-88.82C145.39,-76.85 157,-61.54 166.83,-48.59"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="169.17,-50.13 171.78,-42.07 164.71,-46.75 169.17,-50.13"/>
+</g>
+<!-- n5&#45;&gt;n0 -->
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n0</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M202.4,-42.14C224.87,-73.6 264,-137.13 264,-198 264,-289 264,-289 264,-289 264,-345.06 232.64,-404.34 211.61,-437.8"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="208.99,-436.69 207.03,-444.94 213.7,-439.71 208.99,-436.69"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

@@ -1,0 +1,19 @@
+{
+  "sentences": [
+    {
+      "id": "example",
+      "text": "Replace with the exact recorded sentence.",
+      "start_s": null,
+      "end_s": null,
+      "words": [],
+      "required_visible": "Replace with exact target",
+      "highlight_target": "Replace with exact target",
+      "trigger_word": "Replace",
+      "trigger_s": null,
+      "forbidden_visible": "Replace",
+      "reveal_times_s": [],
+      "verdict": "PENDING"
+    }
+  ],
+  "cuts_s": []
+}

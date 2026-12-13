@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "stored records: 1\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

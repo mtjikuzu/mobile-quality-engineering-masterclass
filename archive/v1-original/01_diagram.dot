@@ -1,0 +1,16 @@
+digraph G { graph [bgcolor="#101B30", rankdir=LR, pad="0.35", nodesep="0.42", ranksep="0.65", fontname="DejaVu Sans", dpi=150]; node [shape=box, style="rounded,filled", fillcolor="#203652", color="#57D9E8", fontcolor="white", fontname="DejaVu Sans", fontsize=18, margin="0.20,0.15"]; edge [color="#57D9E8", arrowsize=0.8, penwidth=2];
+n0 [label="Mobile app"];
+n1 [label="Device diversity"];
+n2 [label="Network changes"];
+n3 [label="OS behavior"];
+n4 [label="Interruptions"];
+n5 [label="Continuous feedback"];
+n0 -> n1;
+n0 -> n2;
+n0 -> n3;
+n0 -> n4;
+n1 -> n5;
+n2 -> n5;
+n3 -> n5;
+n4 -> n5;
+}

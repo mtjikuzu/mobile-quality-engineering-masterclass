@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">Self-Healing Test Automation: Benefits and Risks</text><g transform="translate(614.48 155.00) scale(1.4944)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 443.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-443.2 437.2,-443.2 437.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M358,-418C358,-418 170,-418 170,-418 164,-418 158,-412 158,-406 158,-406 158,-388 158,-388 158,-382 164,-376 170,-376 170,-376 358,-376 358,-376 364,-376 370,-382 370,-388 370,-388 370,-406 370,-406 370,-412 364,-418 358,-418"/>
+<text text-anchor="middle" x="264" y="-392.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Original locator fails</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M350,-329C350,-329 178,-329 178,-329 172,-329 166,-323 166,-317 166,-317 166,-299 166,-299 166,-293 172,-287 178,-287 178,-287 350,-287 350,-287 356,-287 362,-293 362,-299 362,-299 362,-317 362,-317 362,-323 356,-329 350,-329"/>
+<text text-anchor="middle" x="264" y="-303.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Propose candidate</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M264,-375.82C264,-364.4 264,-349.94 264,-337.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="266.8,-337.07 264,-329.07 261.2,-337.07 266.8,-337.07"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M338.5,-240C338.5,-240 189.5,-240 189.5,-240 183.5,-240 177.5,-234 177.5,-228 177.5,-228 177.5,-190 177.5,-190 177.5,-184 183.5,-178 189.5,-178 189.5,-178 338.5,-178 338.5,-178 344.5,-178 350.5,-184 350.5,-190 350.5,-190 350.5,-228 350.5,-228 350.5,-234 344.5,-240 338.5,-240"/>
+<text text-anchor="middle" x="264" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Check semantic</text>
+<text text-anchor="middle" x="264" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">identity</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M264,-286.9C264,-275.69 264,-261.35 264,-248.1"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="266.8,-248.02 264,-240.02 261.2,-248.02 266.8,-248.02"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M275,-131C275,-131 117,-131 117,-131 111,-131 105,-125 105,-119 105,-119 105,-101 105,-101 105,-95 111,-89 117,-89 117,-89 275,-89 275,-89 281,-89 287,-95 287,-101 287,-101 287,-119 287,-119 287,-125 281,-131 275,-131"/>
+<text text-anchor="middle" x="196" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Review evidence</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M242.86,-177.84C233.84,-164.98 223.42,-150.11 214.69,-137.66"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="216.92,-135.97 210.04,-131.02 212.34,-139.18 216.92,-135.97"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M400,-42C400,-42 266,-42 266,-42 260,-42 254,-36 254,-30 254,-30 254,-12 254,-12 254,-6 260,0 266,0 266,0 400,0 400,0 406,0 412,-6 412,-12 412,-12 412,-30 412,-30 412,-36 406,-42 400,-42"/>
+<text text-anchor="middle" x="333" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Reject and fail</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M280.47,-177.85C287.69,-163.86 295.89,-146.86 302,-131 312.35,-104.14 320.99,-72.38 326.5,-50.09"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="329.29,-50.48 328.46,-42.04 323.85,-49.16 329.29,-50.48"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M212,-42C212,-42 12,-42 12,-42 6,-42 0,-36 0,-30 0,-30 0,-12 0,-12 0,-6 6,0 12,0 12,0 212,0 212,0 218,0 224,-6 224,-12 224,-12 224,-30 224,-30 224,-36 218,-42 212,-42"/>
+<text text-anchor="middle" x="112" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Approve code change</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M176.52,-88.82C164.75,-76.63 149.63,-60.98 136.99,-47.88"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="138.95,-45.88 131.38,-42.07 134.92,-49.77 138.95,-45.88"/>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n3&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M227.77,-88.82C247.66,-76.19 273.41,-59.84 294.45,-46.48"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="296.15,-48.72 301.4,-42.07 293.14,-43.99 296.15,-48.72"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

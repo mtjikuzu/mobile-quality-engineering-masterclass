@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "exit_status": 0,
+    "stdout": "('A', 'B') A assertion False\nisolated A assertion True\n('B', 'A') A assertion True\nisolated A assertion True\n",
+    "stderr": "",
+    "python": "3.13.5"
+  }
+]

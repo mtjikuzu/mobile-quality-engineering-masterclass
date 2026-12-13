@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">How to Choose Stable Mobile Element Locators</text><g transform="translate(554.79 155.00) scale(1.7526)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 374.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-374.2 437.2,-374.2 437.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M281.5,-349C281.5,-349 144.5,-349 144.5,-349 138.5,-349 132.5,-343 132.5,-337 132.5,-337 132.5,-319 132.5,-319 132.5,-313 138.5,-307 144.5,-307 144.5,-307 281.5,-307 281.5,-307 287.5,-307 293.5,-313 293.5,-319 293.5,-319 293.5,-337 293.5,-337 293.5,-343 287.5,-349 281.5,-349"/>
+<text text-anchor="middle" x="213" y="-323.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Element intent</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M194,-250C194,-250 12,-250 12,-250 6,-250 0,-244 0,-238 0,-238 0,-220 0,-220 0,-214 6,-208 12,-208 12,-208 194,-208 194,-208 200,-208 206,-214 206,-220 206,-220 206,-238 206,-238 206,-244 200,-250 194,-250"/>
+<text text-anchor="middle" x="103" y="-224.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Android resource ID</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M190.21,-306.9C173.39,-292.07 150.38,-271.78 132.22,-255.76"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="133.62,-253.26 125.76,-250.07 129.91,-257.46 133.62,-253.26"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M400,-260C400,-260 248,-260 248,-260 242,-260 236,-254 236,-248 236,-248 236,-210 236,-210 236,-204 242,-198 248,-198 248,-198 400,-198 400,-198 406,-198 412,-204 412,-210 412,-210 412,-248 412,-248 412,-254 406,-260 400,-260"/>
+<text text-anchor="middle" x="324" y="-234.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">iOS accessibility</text>
+<text text-anchor="middle" x="324" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">identifier</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M236,-306.9C249.68,-294.95 267.42,-279.44 283.39,-265.49"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="285.46,-267.4 289.64,-260.02 281.78,-263.18 285.46,-267.4"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M307.5,-151C307.5,-151 118.5,-151 118.5,-151 112.5,-151 106.5,-145 106.5,-139 106.5,-139 106.5,-121 106.5,-121 106.5,-115 112.5,-109 118.5,-109 118.5,-109 307.5,-109 307.5,-109 313.5,-109 319.5,-115 319.5,-121 319.5,-121 319.5,-139 319.5,-139 319.5,-145 313.5,-151 307.5,-151"/>
+<text text-anchor="middle" x="213" y="-125.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Find unique element</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M125.79,-207.9C142.61,-193.07 165.62,-172.78 183.78,-156.76"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="186.09,-158.46 190.24,-151.07 182.38,-154.26 186.09,-158.46"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M289.49,-197.84C274.23,-184.51 256.49,-169 241.94,-156.29"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="243.78,-154.18 235.91,-151.02 240.09,-158.4 243.78,-154.18"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M288,-62C288,-62 138,-62 138,-62 132,-62 126,-56 126,-50 126,-50 126,-12 126,-12 126,-6 132,0 138,0 138,0 288,0 288,0 294,0 300,-6 300,-12 300,-12 300,-50 300,-50 300,-56 294,-62 288,-62"/>
+<text text-anchor="middle" x="213" y="-36.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Assert expected</text>
+<text text-anchor="middle" x="213" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">behavior</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge5" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M213,-108.9C213,-97.69 213,-83.35 213,-70.1"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="215.8,-70.02 213,-62.02 210.2,-70.02 215.8,-70.02"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

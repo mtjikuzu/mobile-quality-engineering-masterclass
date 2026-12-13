@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "serial work units: 50\nworker loads: [10, 10, 10, 10, 10]\nideal critical path units: 10\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

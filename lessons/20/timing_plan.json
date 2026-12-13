@@ -1,0 +1,101 @@
+[
+  {
+    "beat": "goal",
+    "spoken_text": "Audit a small example strategy against required journeys and testing activities. We will use a small Python model to check the rule.",
+    "estimated_start_s": 0,
+    "estimated_end_s": 11.0,
+    "required_visible": "Opening goal",
+    "trigger_hint": "goal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "theory",
+    "spoken_text": "Combine usage-based device selection, risk-prioritized journeys, tiered automation, reliable architecture, real-device regression and human exploration into a feedback loop. Establish baseline metrics before claiming improvement.",
+    "estimated_start_s": 11.0,
+    "estimated_end_s": 23.5,
+    "required_visible": "Relevant board concepts",
+    "trigger_hint": "first concept",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "prediction",
+    "spoken_text": "Does a plan covering login alone cover all required journeys?",
+    "estimated_start_s": 23.5,
+    "estimated_end_s": 28.5,
+    "required_visible": "Prediction question only",
+    "trigger_hint": "question",
+    "pause_after_s": 3,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "editor",
+    "spoken_text": "A testing strategy states which risks and journeys will receive checks. The required set contains four journeys. Set difference identifies missing journeys.",
+    "estimated_start_s": 31.5,
+    "estimated_end_s": 42.5,
+    "required_visible": "Real editor and relevant model lines",
+    "trigger_hint": "first defined term",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "setup",
+    "spoken_text": "Python three point thirteen is the baseline. Open the lesson folder in a clean editor. The file named demo dot py contains the model. No external packages are needed.",
+    "estimated_start_s": 42.5,
+    "estimated_end_s": 57.0,
+    "required_visible": "Editor file and Python version check",
+    "trigger_hint": "Python",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "run",
+    "spoken_text": "In the terminal, enter python3 demo.py.",
+    "estimated_start_s": 57.0,
+    "estimated_end_s": 60.0,
+    "required_visible": "Real terminal command, no result yet",
+    "trigger_hint": "terminal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "result",
+    "spoken_text": "The initial plan covers one of four and misses offline, playback and watchlist. The revised plan covers all four planned journeys. Planned coverage does not establish executed coverage.",
+    "estimated_start_s": 60.0,
+    "estimated_end_s": 74.0,
+    "required_visible": "Actual recorded output, already visible",
+    "trigger_hint": "first result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "recap",
+    "spoken_text": "Compare that result with your prediction. The result establishes the rule for these inputs only. It does not establish native mobile behavior.",
+    "estimated_start_s": 74.0,
+    "estimated_end_s": 85.0,
+    "required_visible": "Board recap and observed counts",
+    "trigger_hint": "result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "exercise",
+    "spoken_text": "Change one input, predict what will happen, and run the same command again. Check the output against the rule. Restore the original input.",
+    "estimated_start_s": 85.0,
+    "estimated_end_s": 96.5,
+    "required_visible": "Exercise and ordered checklist",
+    "trigger_hint": "Change",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  }
+]

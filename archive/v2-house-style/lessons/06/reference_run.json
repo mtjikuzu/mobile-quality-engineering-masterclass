@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "exit_status": 0,
+    "stdout": "shared Android/iOS journey -> Appium\nAndroid app-specific check -> Espresso\nApple UI interaction -> XCUIAutomation\ndistinct tools: 3\n",
+    "stderr": "",
+    "python": "3.13.5"
+  }
+]

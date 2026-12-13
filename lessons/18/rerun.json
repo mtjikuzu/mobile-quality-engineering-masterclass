@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "repeated UI setup setup operations 9 assertions 3\nisolated prebuilt fixture setup operations 3 assertions 3\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "exit_status": 0,
+    "stdout": "batch 1 ['A', 'B']\nbatch 2 ['C', 'D']\nbatch 3 ['E']\nbatches: 3\n",
+    "stderr": "",
+    "python": "3.13.5"
+  }
+]

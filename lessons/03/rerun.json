@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "core: ['A', 'B', 'C']\nsession share: 80 / 100\nwith risk sentinel: ['A', 'B', 'C', 'D']\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

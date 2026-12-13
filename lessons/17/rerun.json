@@ -1,0 +1,16 @@
+[
+  {
+    "command": "python3 demo.py pass",
+    "stdout": "unit PASS\nAndroid smoke PASS\niOS smoke PASS\ngate: PASS\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  },
+  {
+    "command": "python3 demo.py fail",
+    "stdout": "unit PASS\nAndroid smoke PASS\niOS smoke FAIL\ngate: BLOCK\n",
+    "stderr": "",
+    "exit_status": 1,
+    "matches_reference": true
+  }
+]

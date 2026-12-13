@@ -1,0 +1,101 @@
+[
+  {
+    "beat": "goal",
+    "spoken_text": "Calculate whether a fixed-width control fits two viewport widths. We will use a small Python model to check the rule.",
+    "estimated_start_s": 0,
+    "estimated_end_s": 10.0,
+    "required_visible": "Opening goal",
+    "trigger_hint": "goal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "theory",
+    "spoken_text": "Fragmentation means supported devices differ in screen dimensions, OS versions, memory, manufacturer behavior and other capabilities. Android and iOS both have meaningful variation; the difference is degree and ecosystem.",
+    "estimated_start_s": 10.0,
+    "estimated_end_s": 24.5,
+    "required_visible": "Relevant board concepts",
+    "trigger_hint": "first concept",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "prediction",
+    "spoken_text": "Will a 360-unit control fit a 320-unit viewport?",
+    "estimated_start_s": 24.5,
+    "estimated_end_s": 28.5,
+    "required_visible": "Prediction question only",
+    "trigger_hint": "question",
+    "pause_after_s": 3,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "editor",
+    "spoken_text": "The fixed control is 360 units wide. A viewport is the available display area. The comparison asks whether the control width is no greater than the available width.",
+    "estimated_start_s": 31.5,
+    "estimated_end_s": 45.5,
+    "required_visible": "Real editor and relevant model lines",
+    "trigger_hint": "first defined term",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "setup",
+    "spoken_text": "Python three point thirteen is the baseline. Open the lesson folder in a clean editor. The file named demo dot py contains the model. No external packages are needed.",
+    "estimated_start_s": 45.5,
+    "estimated_end_s": 60.0,
+    "required_visible": "Editor file and Python version check",
+    "trigger_hint": "Python",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "run",
+    "spoken_text": "In the terminal, enter python3 demo.py.",
+    "estimated_start_s": 60.0,
+    "estimated_end_s": 63.0,
+    "required_visible": "Real terminal command, no result yet",
+    "trigger_hint": "terminal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "result",
+    "spoken_text": "At 320 units the fixed control does not fit; the adaptive width does. At 400 units both fit. This is arithmetic, not a layout inspection.",
+    "estimated_start_s": 63.0,
+    "estimated_end_s": 75.5,
+    "required_visible": "Actual recorded output, already visible",
+    "trigger_hint": "first result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "recap",
+    "spoken_text": "Compare that result with your prediction. The result establishes the rule for these inputs only. It does not establish native mobile behavior.",
+    "estimated_start_s": 75.5,
+    "estimated_end_s": 86.5,
+    "required_visible": "Board recap and observed counts",
+    "trigger_hint": "result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "exercise",
+    "spoken_text": "Change one input, predict what will happen, and run the same command again. Check the output against the rule. Restore the original input.",
+    "estimated_start_s": 86.5,
+    "estimated_end_s": 98.0,
+    "required_visible": "Exercise and ordered checklist",
+    "trigger_hint": "Change",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  }
+]

@@ -1,0 +1,16 @@
+digraph G { graph [bgcolor="#FAFAF7", rankdir=TB, pad="0.35", nodesep="0.42", ranksep="0.65", fontname="DejaVu Sans", dpi=150]; node [shape=box, style="rounded,filled", fillcolor="#EFF6FF", color="#1D4ED8", fontcolor="#161616", fontname="DejaVu Sans", fontsize=18, margin="0.20,0.15"]; edge [color="#1D4ED8", arrowsize=0.8, penwidth=2];
+n0 [label="Risk and analytics"];
+n1 [label="Core matrix and\njourneys"];
+n2 [label="Commit checks"];
+n3 [label="Nightly real-device\nsuite"];
+n4 [label="Exploration and beta"];
+n5 [label="Measure and improve"];
+n0 -> n1;
+n1 -> n2;
+n1 -> n3;
+n1 -> n4;
+n2 -> n5;
+n3 -> n5;
+n4 -> n5;
+n5 -> n0;
+}

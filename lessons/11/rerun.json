@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "test-a PASS\ntest-b PASS\nmapping definitions: 1\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

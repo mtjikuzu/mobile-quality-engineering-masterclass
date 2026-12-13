@@ -1,0 +1,30 @@
+name: QELab
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  QELab:
+    type: application
+    platform: iOS
+    sources: [QELab]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.qelab
+        GENERATE_INFOPLIST_FILE: YES
+  QELabUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [QELabUITests]
+    dependencies:
+      - target: QELab
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.qelab.uitests
+schemes:
+  QELab:
+    build:
+      targets:
+        QELab: all
+    test:
+      targets: [QELabUITests]

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">Why Mobile Testing Is Different from Web Testing</text><g transform="translate(240.00 256.80) scale(1.8358)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 245.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-245.2 759.2,-245.2 759.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M445,-220C445,-220 341,-220 341,-220 335,-220 329,-214 329,-208 329,-208 329,-190 329,-190 329,-184 335,-178 341,-178 341,-178 445,-178 445,-178 451,-178 457,-184 457,-190 457,-190 457,-208 457,-208 457,-214 451,-220 445,-220"/>
+<text text-anchor="middle" x="393" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Mobile app</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M162,-131C162,-131 12,-131 12,-131 6,-131 0,-125 0,-119 0,-119 0,-101 0,-101 0,-95 6,-89 12,-89 12,-89 162,-89 162,-89 168,-89 174,-95 174,-101 174,-101 174,-119 174,-119 174,-125 168,-131 162,-131"/>
+<text text-anchor="middle" x="87" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Device diversity</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M328.85,-179.76C281.28,-166.24 216.16,-147.72 165.47,-133.31"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="165.93,-130.53 157.47,-131.04 164.4,-135.92 165.93,-130.53"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M378,-131C378,-131 216,-131 216,-131 210,-131 204,-125 204,-119 204,-119 204,-101 204,-101 204,-95 210,-89 216,-89 216,-89 378,-89 378,-89 384,-89 390,-95 390,-101 390,-101 390,-119 390,-119 390,-125 384,-131 378,-131"/>
+<text text-anchor="middle" x="297" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Network changes</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M370.73,-177.82C357.16,-165.52 339.7,-149.69 325.17,-136.53"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="326.95,-134.37 319.14,-131.07 323.19,-138.52 326.95,-134.37"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M548,-131C548,-131 432,-131 432,-131 426,-131 420,-125 420,-119 420,-119 420,-101 420,-101 420,-95 426,-89 432,-89 432,-89 548,-89 548,-89 554,-89 560,-95 560,-101 560,-101 560,-119 560,-119 560,-125 554,-131 548,-131"/>
+<text text-anchor="middle" x="490" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">OS behavior</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M415.5,-177.82C429.21,-165.52 446.86,-149.69 461.54,-136.53"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="463.54,-138.49 467.62,-131.07 459.8,-134.33 463.54,-138.49"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M722,-131C722,-131 602,-131 602,-131 596,-131 590,-125 590,-119 590,-119 590,-101 590,-101 590,-95 596,-89 602,-89 602,-89 722,-89 722,-89 728,-89 734,-95 734,-101 734,-101 734,-119 734,-119 734,-125 728,-131 722,-131"/>
+<text text-anchor="middle" x="662" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Interruptions</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n0&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M455.05,-177.93C495.95,-164.7 549.59,-147.36 592.01,-133.64"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="593.04,-136.24 599.79,-131.12 591.32,-130.92 593.04,-136.24"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M490.5,-42C490.5,-42 295.5,-42 295.5,-42 289.5,-42 283.5,-36 283.5,-30 283.5,-30 283.5,-12 283.5,-12 283.5,-6 289.5,0 295.5,0 295.5,0 490.5,0 490.5,0 496.5,0 502.5,-6 502.5,-12 502.5,-12 502.5,-30 502.5,-30 502.5,-36 496.5,-42 490.5,-42"/>
+<text text-anchor="middle" x="393" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Continuous feedback</text>
+</g>
+<!-- n1&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n1&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M157.59,-88.93C204.48,-75.6 266.11,-58.08 314.54,-44.31"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="315.57,-46.92 322.5,-42.04 314.04,-41.54 315.57,-46.92"/>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n2&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M319.27,-88.82C332.84,-76.52 350.3,-60.69 364.83,-47.53"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="366.81,-49.52 370.86,-42.07 363.05,-45.37 366.81,-49.52"/>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge7" class="edge">
+<title>n3&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M467.5,-88.82C453.79,-76.52 436.14,-60.69 421.46,-47.53"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="423.2,-45.33 415.38,-42.07 419.46,-49.49 423.2,-45.33"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge8" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M599.95,-88.93C559.05,-75.7 505.41,-58.36 462.99,-44.64"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="463.68,-41.92 455.21,-42.12 461.96,-47.24 463.68,-41.92"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

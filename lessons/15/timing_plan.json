@@ -1,0 +1,101 @@
+[
+  {
+    "beat": "goal",
+    "spoken_text": "Enumerate two shared-state orderings and compare isolated accounts. We will use a small Python model to check the rule.",
+    "estimated_start_s": 0,
+    "estimated_end_s": 9.5,
+    "required_visible": "Opening goal",
+    "trigger_hint": "goal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "theory",
+    "spoken_text": "Flakiness is inconsistent test behavior under nominally equivalent conditions. Investigate synchronization, shared data, remote dependencies, unstable locators, device health and genuine app races. Preserve the initial failure.",
+    "estimated_start_s": 9.5,
+    "estimated_end_s": 23.0,
+    "required_visible": "Relevant board concepts",
+    "trigger_hint": "first concept",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "prediction",
+    "spoken_text": "Can operation order change the result without changing the code?",
+    "estimated_start_s": 23.0,
+    "estimated_end_s": 28.0,
+    "required_visible": "Prediction question only",
+    "trigger_hint": "question",
+    "pause_after_s": 3,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "editor",
+    "spoken_text": "A flaky test gives inconsistent outcomes under equivalent intended conditions. The model enumerates two possible orders in which users write to a shared account.",
+    "estimated_start_s": 31.0,
+    "estimated_end_s": 43.0,
+    "required_visible": "Real editor and relevant model lines",
+    "trigger_hint": "first defined term",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "setup",
+    "spoken_text": "Python three point thirteen is the baseline. Open the lesson folder in a clean editor. The file named demo dot py contains the model. No external packages are needed.",
+    "estimated_start_s": 43.0,
+    "estimated_end_s": 57.5,
+    "required_visible": "Editor file and Python version check",
+    "trigger_hint": "Python",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "run",
+    "spoken_text": "In the terminal, enter python3 demo.py.",
+    "estimated_start_s": 57.5,
+    "estimated_end_s": 60.5,
+    "required_visible": "Real terminal command, no result yet",
+    "trigger_hint": "terminal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "result",
+    "spoken_text": "When A writes first, B overwrites the owner and A fails. When A writes last, A passes. Both isolated-account checks pass because neither user overwrites the other.",
+    "estimated_start_s": 60.5,
+    "estimated_end_s": 74.0,
+    "required_visible": "Actual recorded output, already visible",
+    "trigger_hint": "first result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "recap",
+    "spoken_text": "Compare that result with your prediction. The result establishes the rule for these inputs only. It does not establish native mobile behavior.",
+    "estimated_start_s": 74.0,
+    "estimated_end_s": 85.0,
+    "required_visible": "Board recap and observed counts",
+    "trigger_hint": "result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "exercise",
+    "spoken_text": "Change one input, predict what will happen, and run the same command again. Check the output against the rule. Restore the original input.",
+    "estimated_start_s": 85.0,
+    "estimated_end_s": 96.5,
+    "required_visible": "Exercise and ordered checklist",
+    "trigger_hint": "Change",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  }
+]

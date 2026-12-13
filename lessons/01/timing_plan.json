@@ -1,0 +1,101 @@
+[
+  {
+    "beat": "goal",
+    "spoken_text": "Check whether three environmental changes violate a tiny playback contract. We will use a small Python model to check the rule.",
+    "estimated_start_s": 0,
+    "estimated_end_s": 10.5,
+    "required_visible": "Opening goal",
+    "trigger_hint": "goal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "theory",
+    "spoken_text": "Mobile quality depends on device capabilities, operating system behavior, changing connectivity and interruptions. Agile quality engineering brings those risks into feature design and continuous feedback, rather than postponing them to release day.",
+    "estimated_start_s": 10.5,
+    "estimated_end_s": 26.5,
+    "required_visible": "Relevant board concepts",
+    "trigger_hint": "first concept",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "prediction",
+    "spoken_text": "Will a baseline-only check catch the broken recovery rule?",
+    "estimated_start_s": 26.5,
+    "estimated_end_s": 31.0,
+    "required_visible": "Prediction question only",
+    "trigger_hint": "question",
+    "pause_after_s": 3,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "editor",
+    "spoken_text": "The four Boolean values are deliberately chosen inputs, not observations from a phone. The loop prints PASS for true and FAIL for false.",
+    "estimated_start_s": 34.0,
+    "estimated_end_s": 45.5,
+    "required_visible": "Real editor and relevant model lines",
+    "trigger_hint": "first defined term",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "setup",
+    "spoken_text": "Python three point thirteen is the baseline. Open the lesson folder in a clean editor. The file named demo dot py contains the model. No external packages are needed.",
+    "estimated_start_s": 45.5,
+    "estimated_end_s": 60.0,
+    "required_visible": "Editor file and Python version check",
+    "trigger_hint": "Python",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "run",
+    "spoken_text": "In the terminal, enter python3 demo.py.",
+    "estimated_start_s": 60.0,
+    "estimated_end_s": 63.0,
+    "required_visible": "Real terminal command, no result yet",
+    "trigger_hint": "terminal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "result",
+    "spoken_text": "The baseline, rotation and resume fixtures are true. Offline recovery is false. The final count is one because exactly one input is false.",
+    "estimated_start_s": 63.0,
+    "estimated_end_s": 74.5,
+    "required_visible": "Actual recorded output, already visible",
+    "trigger_hint": "first result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "recap",
+    "spoken_text": "Compare that result with your prediction. The result establishes the rule for these inputs only. It does not establish native mobile behavior.",
+    "estimated_start_s": 74.5,
+    "estimated_end_s": 85.5,
+    "required_visible": "Board recap and observed counts",
+    "trigger_hint": "result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "exercise",
+    "spoken_text": "Change one input, predict what will happen, and run the same command again. Check the output against the rule. Restore the original input.",
+    "estimated_start_s": 85.5,
+    "estimated_end_s": 97.0,
+    "required_visible": "Exercise and ordered checklist",
+    "trigger_hint": "Change",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "initial missing ['offline', 'playback', 'watchlist'] planned 1 of 4\nrevised missing [] planned 4 of 4\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

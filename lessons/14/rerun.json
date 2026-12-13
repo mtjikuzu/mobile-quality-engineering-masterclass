@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "Android system back Home\niOS UI back control Home\nOther unsupported platform\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "{'platformName': 'Android', 'appium:automationName': 'UiAutomator2'}\n{'platformName': 'iOS', 'appium:automationName': 'XCUITest'}\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

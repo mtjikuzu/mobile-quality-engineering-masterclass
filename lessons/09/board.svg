@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">Risk-Based Testing: What Should You Automate First?</text><g transform="translate(570.33 155.00) scale(1.8450)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 354.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-354.2 397.2,-354.2 397.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M269.5,-329C269.5,-329 114.5,-329 114.5,-329 108.5,-329 102.5,-323 102.5,-317 102.5,-317 102.5,-299 102.5,-299 102.5,-293 108.5,-287 114.5,-287 114.5,-287 269.5,-287 269.5,-287 275.5,-287 281.5,-293 281.5,-299 281.5,-299 281.5,-317 281.5,-317 281.5,-323 275.5,-329 269.5,-329"/>
+<text text-anchor="middle" x="192" y="-303.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Identify journeys</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M172,-240C172,-240 12,-240 12,-240 6,-240 0,-234 0,-228 0,-228 0,-210 0,-210 0,-204 6,-198 12,-198 12,-198 172,-198 172,-198 178,-198 184,-204 184,-210 184,-210 184,-228 184,-228 184,-234 178,-240 172,-240"/>
+<text text-anchor="middle" x="92" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Assess likelihood</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M168.81,-286.82C154.67,-274.52 136.48,-258.69 121.34,-245.53"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="122.94,-243.21 115.07,-240.07 119.27,-247.43 122.94,-243.21"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M360,-240C360,-240 226,-240 226,-240 220,-240 214,-234 214,-228 214,-228 214,-210 214,-210 214,-204 220,-198 226,-198 226,-198 360,-198 360,-198 366,-198 372,-204 372,-210 372,-210 372,-228 372,-228 372,-234 366,-240 360,-240"/>
+<text text-anchor="middle" x="293" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Assess impact</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M215.43,-286.82C229.7,-274.52 248.08,-258.69 263.36,-245.53"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="265.47,-247.41 269.7,-240.07 261.81,-243.17 265.47,-247.41"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M241,-151C241,-151 143,-151 143,-151 137,-151 131,-145 131,-139 131,-139 131,-121 131,-121 131,-115 137,-109 143,-109 143,-109 241,-109 241,-109 247,-109 253,-115 253,-121 253,-121 253,-139 253,-139 253,-145 247,-151 241,-151"/>
+<text text-anchor="middle" x="192" y="-125.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Rank risks</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M115.19,-197.82C129.33,-185.52 147.52,-169.69 162.66,-156.53"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="164.73,-158.43 168.93,-151.07 161.06,-154.21 164.73,-158.43"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M269.57,-197.82C255.3,-185.52 236.92,-169.69 221.64,-156.53"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="223.19,-154.17 215.3,-151.07 219.53,-158.41 223.19,-154.17"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M293,-62C293,-62 91,-62 91,-62 85,-62 79,-56 79,-50 79,-50 79,-12 79,-12 79,-6 85,0 91,0 91,0 293,0 293,0 299,0 305,-6 305,-12 305,-12 305,-50 305,-50 305,-56 299,-62 293,-62"/>
+<text text-anchor="middle" x="192" y="-36.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Choose test level and</text>
+<text text-anchor="middle" x="192" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">cadence</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge5" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M192,-108.9C192,-97.69 192,-83.35 192,-70.1"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="194.8,-70.02 192,-62.02 189.2,-70.02 194.8,-70.02"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

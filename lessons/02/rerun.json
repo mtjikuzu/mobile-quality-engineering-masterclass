@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "viewport 320 fixed fits False adaptive fits True\nviewport 400 fixed fits True adaptive fits True\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

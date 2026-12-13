@@ -1,0 +1,7 @@
+{
+  "fixture": "Synthetic two-second white clip and tone. Not a lesson or recorded narration.",
+  "exit_status": 0,
+  "stdout": "Extracted 7 frames. Publication remains blocked pending review.\n",
+  "stderr": "",
+  "frame_count": 7
+}

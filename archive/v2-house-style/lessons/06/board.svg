@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">Appium vs. Espresso vs. XCUITest</text><g transform="translate(240.00 244.58) scale(1.7935)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 265.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-265.2 777.7,-265.2 777.7,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M428,-240C428,-240 315,-240 315,-240 309,-240 303,-234 303,-228 303,-228 303,-210 303,-210 303,-204 309,-198 315,-198 315,-198 428,-198 428,-198 434,-198 440,-204 440,-210 440,-210 440,-228 440,-228 440,-234 434,-240 428,-240"/>
+<text text-anchor="middle" x="371.5" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Team needs</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M215,-151C215,-151 12,-151 12,-151 6,-151 0,-145 0,-139 0,-139 0,-101 0,-101 0,-95 6,-89 12,-89 12,-89 215,-89 215,-89 221,-89 227,-95 227,-101 227,-101 227,-139 227,-139 227,-145 221,-151 215,-151"/>
+<text text-anchor="middle" x="113.5" y="-125.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Shared cross&#45;platform</text>
+<text text-anchor="middle" x="113.5" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">flows</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M318.04,-197.9C284.28,-185.21 239.86,-168.51 201.04,-153.91"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="201.83,-151.22 193.35,-151.02 199.86,-156.46 201.83,-151.22"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M474,-141C474,-141 269,-141 269,-141 263,-141 257,-135 257,-129 257,-129 257,-111 257,-111 257,-105 263,-99 269,-99 269,-99 474,-99 474,-99 480,-99 486,-105 486,-111 486,-111 486,-129 486,-129 486,-135 480,-141 474,-141"/>
+<text text-anchor="middle" x="371.5" y="-115.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Android&#45;native checks</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M371.5,-197.9C371.5,-183.86 371.5,-164.9 371.5,-149.33"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="374.3,-149.07 371.5,-141.07 368.7,-149.07 374.3,-149.07"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M740.5,-141C740.5,-141 528.5,-141 528.5,-141 522.5,-141 516.5,-135 516.5,-129 516.5,-129 516.5,-111 516.5,-111 516.5,-105 522.5,-99 528.5,-99 528.5,-99 740.5,-99 740.5,-99 746.5,-99 752.5,-105 752.5,-111 752.5,-111 752.5,-129 752.5,-129 752.5,-135 746.5,-141 740.5,-141"/>
+<text text-anchor="middle" x="634.5" y="-115.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Apple&#45;native UI checks</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M425.99,-197.9C468.66,-182.16 528.03,-160.27 572.51,-143.86"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="573.54,-146.47 580.08,-141.07 571.6,-141.21 573.54,-146.47"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M150,-42C150,-42 77,-42 77,-42 71,-42 65,-36 65,-30 65,-30 65,-12 65,-12 65,-6 71,0 77,0 77,0 150,0 150,0 156,0 162,-6 162,-12 162,-12 162,-30 162,-30 162,-36 156,-42 150,-42"/>
+<text text-anchor="middle" x="113.5" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Appium</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M113.5,-88.84C113.5,-76.46 113.5,-62.21 113.5,-50.05"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="116.3,-50.02 113.5,-42.02 110.7,-50.02 116.3,-50.02"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M414.5,-42C414.5,-42 328.5,-42 328.5,-42 322.5,-42 316.5,-36 316.5,-30 316.5,-30 316.5,-12 316.5,-12 316.5,-6 322.5,0 328.5,0 328.5,0 414.5,0 414.5,0 420.5,0 426.5,-6 426.5,-12 426.5,-12 426.5,-30 426.5,-30 426.5,-36 420.5,-42 414.5,-42"/>
+<text text-anchor="middle" x="371.5" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Espresso</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M371.5,-98.9C371.5,-84.86 371.5,-65.9 371.5,-50.33"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="374.3,-50.07 371.5,-42.07 368.7,-50.07 374.3,-50.07"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M710.5,-42C710.5,-42 558.5,-42 558.5,-42 552.5,-42 546.5,-36 546.5,-30 546.5,-30 546.5,-12 546.5,-12 546.5,-6 552.5,0 558.5,0 558.5,0 710.5,0 710.5,0 716.5,0 722.5,-6 722.5,-12 722.5,-12 722.5,-30 722.5,-30 722.5,-36 716.5,-42 710.5,-42"/>
+<text text-anchor="middle" x="634.5" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">XCUIAutomation</text>
+</g>
+<!-- n3&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n3&#45;&gt;n6</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M634.5,-98.9C634.5,-84.86 634.5,-65.9 634.5,-50.33"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="637.3,-50.07 634.5,-42.07 631.7,-50.07 637.3,-50.07"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">Explicit Waits vs. Hard-Coded Sleeps</text><g transform="translate(553.73 155.00) scale(1.8450)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 354.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-354.2 415.2,-354.2 415.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M214.5,-329C214.5,-329 153.5,-329 153.5,-329 147.5,-329 141.5,-323 141.5,-317 141.5,-317 141.5,-299 141.5,-299 141.5,-293 147.5,-287 153.5,-287 153.5,-287 214.5,-287 214.5,-287 220.5,-287 226.5,-293 226.5,-299 226.5,-299 226.5,-317 226.5,-317 226.5,-323 220.5,-329 214.5,-329"/>
+<text text-anchor="middle" x="184" y="-303.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Action</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M246.5,-240C246.5,-240 121.5,-240 121.5,-240 115.5,-240 109.5,-234 109.5,-228 109.5,-228 109.5,-190 109.5,-190 109.5,-184 115.5,-178 121.5,-178 121.5,-178 246.5,-178 246.5,-178 252.5,-178 258.5,-184 258.5,-190 258.5,-190 258.5,-228 258.5,-228 258.5,-234 252.5,-240 246.5,-240"/>
+<text text-anchor="middle" x="184" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Poll expected</text>
+<text text-anchor="middle" x="184" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">condition</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M184,-286.9C184,-275.69 184,-261.35 184,-248.1"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="186.8,-248.02 184,-240.02 181.2,-248.02 186.8,-248.02"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M146,-131C146,-131 12,-131 12,-131 6,-131 0,-125 0,-119 0,-119 0,-101 0,-101 0,-95 6,-89 12,-89 12,-89 146,-89 146,-89 152,-89 158,-95 158,-101 158,-101 158,-119 158,-119 158,-125 152,-131 146,-131"/>
+<text text-anchor="middle" x="79" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Condition true</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M151.35,-177.84C137.05,-164.63 120.44,-149.28 106.74,-136.63"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="108.45,-134.39 100.67,-131.02 104.65,-138.51 108.45,-134.39"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M378,-131C378,-131 200,-131 200,-131 194,-131 188,-125 188,-119 188,-119 188,-101 188,-101 188,-95 194,-89 200,-89 200,-89 378,-89 378,-89 384,-89 390,-95 390,-101 390,-101 390,-119 390,-119 390,-125 384,-131 378,-131"/>
+<text text-anchor="middle" x="289" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Deadline exceeded</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M216.65,-177.84C230.95,-164.63 247.56,-149.28 261.26,-136.63"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="263.35,-138.51 267.33,-131.02 259.55,-134.39 263.35,-138.51"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M122,-42C122,-42 36,-42 36,-42 30,-42 24,-36 24,-30 24,-30 24,-12 24,-12 24,-6 30,0 36,0 36,0 122,0 122,0 128,0 134,-6 134,-12 134,-12 134,-30 134,-30 134,-36 128,-42 122,-42"/>
+<text text-anchor="middle" x="79" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Continue</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M79,-88.82C79,-77.4 79,-62.94 79,-50.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="81.8,-50.07 79,-42.07 76.2,-50.07 81.8,-50.07"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M372.5,-42C372.5,-42 205.5,-42 205.5,-42 199.5,-42 193.5,-36 193.5,-30 193.5,-30 193.5,-12 193.5,-12 193.5,-6 199.5,0 205.5,0 205.5,0 372.5,0 372.5,0 378.5,0 384.5,-6 384.5,-12 384.5,-12 384.5,-30 384.5,-30 384.5,-36 378.5,-42 372.5,-42"/>
+<text text-anchor="middle" x="289" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Fail with evidence</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M289,-88.82C289,-77.4 289,-62.94 289,-50.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="291.8,-50.07 289,-42.07 286.2,-50.07 291.8,-50.07"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

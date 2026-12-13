@@ -1,0 +1,101 @@
+[
+  {
+    "beat": "goal",
+    "spoken_text": "Count repeated setup operations before and after using isolated prebuilt fixtures. We will use a small Python model to check the rule.",
+    "estimated_start_s": 0,
+    "estimated_end_s": 11.0,
+    "required_visible": "Opening goal",
+    "trigger_hint": "goal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "theory",
+    "spoken_text": "Measure first: separate queue, setup, test execution and reporting time. Remove unnecessary UI work, use lower-level tests where adequate, replace sleeps, reuse safe fixtures and shard by duration.",
+    "estimated_start_s": 11.0,
+    "estimated_end_s": 25.0,
+    "required_visible": "Relevant board concepts",
+    "trigger_hint": "first concept",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "prediction",
+    "spoken_text": "Can setup work decrease while assertion count stays constant?",
+    "estimated_start_s": 25.0,
+    "estimated_end_s": 29.5,
+    "required_visible": "Prediction question only",
+    "trigger_hint": "question",
+    "pause_after_s": 3,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "editor",
+    "spoken_text": "A fixture prepares the state a test needs. The model assigns three setup operations per case to repeated UI setup and one per case to prebuilt fixtures.",
+    "estimated_start_s": 32.5,
+    "estimated_end_s": 46.0,
+    "required_visible": "Real editor and relevant model lines",
+    "trigger_hint": "first defined term",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "setup",
+    "spoken_text": "Python three point thirteen is the baseline. Open the lesson folder in a clean editor. The file named demo dot py contains the model. No external packages are needed.",
+    "estimated_start_s": 46.0,
+    "estimated_end_s": 60.5,
+    "required_visible": "Editor file and Python version check",
+    "trigger_hint": "Python",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "run",
+    "spoken_text": "In the terminal, enter python3 demo.py.",
+    "estimated_start_s": 60.5,
+    "estimated_end_s": 63.5,
+    "required_visible": "Real terminal command, no result yet",
+    "trigger_hint": "terminal",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "result",
+    "spoken_text": "Three cases produce nine setup operations in the first mode and three in the second. Both modes retain three modeled assertions. The counts do not measure test runtime.",
+    "estimated_start_s": 63.5,
+    "estimated_end_s": 77.5,
+    "required_visible": "Actual recorded output, already visible",
+    "trigger_hint": "first result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "recap",
+    "spoken_text": "Compare that result with your prediction. The result establishes the rule for these inputs only. It does not establish native mobile behavior.",
+    "estimated_start_s": 77.5,
+    "estimated_end_s": 88.5,
+    "required_visible": "Board recap and observed counts",
+    "trigger_hint": "result",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  },
+  {
+    "beat": "exercise",
+    "spoken_text": "Change one input, predict what will happen, and run the same command again. Check the output against the rule. Restore the original input.",
+    "estimated_start_s": 88.5,
+    "estimated_end_s": 100.0,
+    "required_visible": "Exercise and ordered checklist",
+    "trigger_hint": "Change",
+    "pause_after_s": 0,
+    "word_timestamps": null,
+    "frame_verdict": "PENDING"
+  }
+]

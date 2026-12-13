@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "exit_status": 0,
+    "stdout": "commit ['unit', 'smoke']\nnightly ['device regression']\nthroughout ['exploration']\nrelease ['beta sweep']\n",
+    "stderr": "",
+    "python": "3.13.5"
+  }
+]

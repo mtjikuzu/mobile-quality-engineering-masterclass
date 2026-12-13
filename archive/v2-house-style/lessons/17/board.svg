@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">Building a Mobile Testing CI/CD Pipeline</text><g transform="translate(720.07 155.00) scale(1.3026)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 512.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-512.2 343.2,-512.2 343.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M224,-487C224,-487 113,-487 113,-487 107,-487 101,-481 101,-475 101,-475 101,-457 101,-457 101,-451 107,-445 113,-445 113,-445 224,-445 224,-445 230,-445 236,-451 236,-457 236,-457 236,-475 236,-475 236,-481 230,-487 224,-487"/>
+<text text-anchor="middle" x="168.5" y="-461.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Pull request</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M260,-398C260,-398 77,-398 77,-398 71,-398 65,-392 65,-386 65,-386 65,-368 65,-368 65,-362 71,-356 77,-356 77,-356 260,-356 260,-356 266,-356 272,-362 272,-368 272,-368 272,-386 272,-386 272,-392 266,-398 260,-398"/>
+<text text-anchor="middle" x="168.5" y="-372.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Unit and API checks</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M168.5,-444.82C168.5,-433.4 168.5,-418.94 168.5,-406.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="171.3,-406.07 168.5,-398.07 165.7,-406.07 171.3,-406.07"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M259,-309C259,-309 78,-309 78,-309 72,-309 66,-303 66,-297 66,-297 66,-279 66,-279 66,-273 72,-267 78,-267 78,-267 259,-267 259,-267 265,-267 271,-273 271,-279 271,-279 271,-297 271,-297 271,-303 265,-309 259,-309"/>
+<text text-anchor="middle" x="168.5" y="-283.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Build platform apps</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M168.5,-355.82C168.5,-344.4 168.5,-329.94 168.5,-317.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="171.3,-317.07 168.5,-309.07 165.7,-317.07 171.3,-317.07"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M151,-220C151,-220 12,-220 12,-220 6,-220 0,-214 0,-208 0,-208 0,-190 0,-190 0,-184 6,-178 12,-178 12,-178 151,-178 151,-178 157,-178 163,-184 163,-190 163,-190 163,-208 163,-208 163,-214 157,-220 151,-220"/>
+<text text-anchor="middle" x="81.5" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Android smoke</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M148.32,-266.82C136.13,-254.63 120.48,-238.98 107.38,-225.88"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="109.21,-223.75 101.57,-220.07 105.25,-227.71 109.21,-223.75"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M306,-220C306,-220 205,-220 205,-220 199,-220 193,-214 193,-208 193,-208 193,-190 193,-190 193,-184 199,-178 205,-178 205,-178 306,-178 306,-178 312,-178 318,-184 318,-190 318,-190 318,-208 318,-208 318,-214 312,-220 306,-220"/>
+<text text-anchor="middle" x="255.5" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">iOS smoke</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M188.68,-266.82C200.87,-254.63 216.52,-238.98 229.62,-225.88"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="231.75,-227.71 235.43,-220.07 227.79,-223.75 231.75,-227.71"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M205.5,-131C205.5,-131 131.5,-131 131.5,-131 125.5,-131 119.5,-125 119.5,-119 119.5,-119 119.5,-101 119.5,-101 119.5,-95 125.5,-89 131.5,-89 131.5,-89 205.5,-89 205.5,-89 211.5,-89 217.5,-95 217.5,-101 217.5,-101 217.5,-119 217.5,-119 217.5,-125 211.5,-131 205.5,-131"/>
+<text text-anchor="middle" x="168.5" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Reports</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n3&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M101.68,-177.82C113.87,-165.63 129.52,-149.98 142.62,-136.88"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="144.75,-138.71 148.43,-131.07 140.79,-134.75 144.75,-138.71"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M235.32,-177.82C223.13,-165.63 207.48,-149.98 194.38,-136.88"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="196.21,-134.75 188.57,-131.07 192.25,-138.71 196.21,-134.75"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M234,-42C234,-42 103,-42 103,-42 97,-42 91,-36 91,-30 91,-30 91,-12 91,-12 91,-6 97,0 103,0 103,0 234,0 234,0 240,0 246,-6 246,-12 246,-12 246,-30 246,-30 246,-36 240,-42 234,-42"/>
+<text text-anchor="middle" x="168.5" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Required gate</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge7" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M168.5,-88.82C168.5,-77.4 168.5,-62.94 168.5,-50.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="171.3,-50.07 168.5,-42.07 165.7,-50.07 171.3,-50.07"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

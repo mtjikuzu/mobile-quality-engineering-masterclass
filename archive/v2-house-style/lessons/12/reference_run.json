@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "exit_status": 0,
+    "stdout": "index 0: login ID matches: 1 login\nindex 0: promo ID matches: 1 login\n",
+    "stderr": "",
+    "python": "3.13.5"
+  }
+]

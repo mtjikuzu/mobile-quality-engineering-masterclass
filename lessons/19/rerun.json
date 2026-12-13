@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "delete reject\nsave review candidate\noriginal failure retained: True\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

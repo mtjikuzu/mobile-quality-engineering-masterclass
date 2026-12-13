@@ -1,0 +1,110 @@
+[
+  {
+    "id": "s01",
+    "beat": "goal",
+    "narration_seed": "Enumerate two shared-state orderings and compare isolated accounts.",
+    "required_visible": "Goal text",
+    "highlight_target": "Goal text",
+    "trigger_word_or_phrase": "goal",
+    "forbidden_visible": "",
+    "word_timestamp": null,
+    "frame_evidence": null,
+    "status": "PENDING_FINAL_SCRIPT_AND_RENDER"
+  },
+  {
+    "id": "s02",
+    "beat": "concept",
+    "narration_seed": "Flakiness is inconsistent test behavior under nominally equivalent conditions. Investigate synchronization, shared data, remote dependencies, unstable locators, device health and genuine app races. Preserve the initial failure.",
+    "required_visible": "Board map, progressive nodes",
+    "highlight_target": "Board map, progressive nodes",
+    "trigger_word_or_phrase": "first named concept",
+    "forbidden_visible": "Any output",
+    "word_timestamp": null,
+    "frame_evidence": null,
+    "status": "PENDING_FINAL_SCRIPT_AND_RENDER"
+  },
+  {
+    "id": "s03",
+    "beat": "prediction",
+    "narration_seed": "Can operation order change the result without changing the code?",
+    "required_visible": "Question only",
+    "highlight_target": "Question only",
+    "trigger_word_or_phrase": "question",
+    "forbidden_visible": "Output or answer",
+    "word_timestamp": null,
+    "frame_evidence": null,
+    "status": "PENDING_FINAL_SCRIPT_AND_RENDER"
+  },
+  {
+    "id": "s04",
+    "beat": "setup",
+    "narration_seed": "The example uses a small Python model. Deterministic enumeration of orderings, not observed nondeterminism or a real device race.",
+    "required_visible": "Editor: demo.py, input definitions",
+    "highlight_target": "Editor: demo.py, input definitions",
+    "trigger_word_or_phrase": "Python",
+    "forbidden_visible": "Terminal output",
+    "word_timestamp": null,
+    "frame_evidence": null,
+    "status": "PENDING_FINAL_SCRIPT_AND_RENDER"
+  },
+  {
+    "id": "s05",
+    "beat": "run",
+    "narration_seed": "Run the model with the command shown in the terminal.",
+    "required_visible": "Real terminal command",
+    "highlight_target": "Real terminal command",
+    "trigger_word_or_phrase": "Run",
+    "forbidden_visible": "Future output",
+    "word_timestamp": null,
+    "frame_evidence": null,
+    "status": "PENDING_FINAL_SCRIPT_AND_RENDER"
+  },
+  {
+    "id": "s06",
+    "beat": "interpret",
+    "narration_seed": "Compare the recorded output with the prediction. Explain each printed line using its input and computation.",
+    "required_visible": "Actual output; write proof on board after visible",
+    "highlight_target": "Actual output; write proof on board after visible",
+    "trigger_word_or_phrase": "recorded output",
+    "forbidden_visible": "Unrecorded results",
+    "word_timestamp": null,
+    "frame_evidence": null,
+    "status": "PENDING_FINAL_SCRIPT_AND_RENDER"
+  },
+  {
+    "id": "s07",
+    "beat": "misconception",
+    "narration_seed": "Do not declare a test flaky merely because rerun passes; real app races can be intermittent. Quarantine must have owner, issue and exit criteria; never silently turn failure green.",
+    "required_visible": "One board claim",
+    "highlight_target": "One board claim",
+    "trigger_word_or_phrase": "first key term",
+    "forbidden_visible": "Unexplained result",
+    "word_timestamp": null,
+    "frame_evidence": null,
+    "status": "PENDING_FINAL_SCRIPT_AND_RENDER"
+  },
+  {
+    "id": "s08",
+    "beat": "recap",
+    "narration_seed": "Return to the original goal. Deterministic enumeration of orderings, not observed nondeterminism or a real device race.",
+    "required_visible": "Map and measured model output",
+    "highlight_target": "Map and measured model output",
+    "trigger_word_or_phrase": "goal",
+    "forbidden_visible": "Native proof claims",
+    "word_timestamp": null,
+    "frame_evidence": null,
+    "status": "PENDING_FINAL_SCRIPT_AND_RENDER"
+  },
+  {
+    "id": "s09",
+    "beat": "exercise",
+    "narration_seed": "Change one input, predict the output, run again and explain the difference.",
+    "required_visible": "Exercise text",
+    "highlight_target": "Exercise text",
+    "trigger_word_or_phrase": "Change",
+    "forbidden_visible": "Exercise answer",
+    "word_timestamp": null,
+    "frame_evidence": null,
+    "status": "PENDING_FINAL_SCRIPT_AND_RENDER"
+  }
+]

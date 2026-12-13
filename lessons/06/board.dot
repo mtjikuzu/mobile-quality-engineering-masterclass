@@ -1,0 +1,15 @@
+digraph G { graph [bgcolor="#FAFAF7", rankdir=TB, pad="0.35", nodesep="0.42", ranksep="0.65", fontname="DejaVu Sans", dpi=150]; node [shape=box, style="rounded,filled", fillcolor="#EFF6FF", color="#1D4ED8", fontcolor="#161616", fontname="DejaVu Sans", fontsize=18, margin="0.20,0.15"]; edge [color="#1D4ED8", arrowsize=0.8, penwidth=2];
+n0 [label="Team needs"];
+n1 [label="Shared cross-platform\nflows"];
+n2 [label="Android-native checks"];
+n3 [label="Apple-native UI checks"];
+n4 [label="Appium"];
+n5 [label="Espresso"];
+n6 [label="XCUIAutomation"];
+n0 -> n1;
+n0 -> n2;
+n0 -> n3;
+n1 -> n4;
+n2 -> n5;
+n3 -> n6;
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "exit_status": 0,
+    "stdout": "core: ['A', 'B', 'C']\nsession share: 80 / 100\nwith risk sentinel: ['A', 'B', 'C', 'D']\n",
+    "stderr": "",
+    "python": "3.13.5"
+  }
+]

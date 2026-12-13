@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">Exploratory Testing in Continuous Delivery</text><g transform="translate(704.06 155.00) scale(1.5611)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 423.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-423.2 302.7,-423.2 302.7,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M202.5,-398C202.5,-398 129.5,-398 129.5,-398 123.5,-398 117.5,-392 117.5,-386 117.5,-386 117.5,-368 117.5,-368 117.5,-362 123.5,-356 129.5,-356 129.5,-356 202.5,-356 202.5,-356 208.5,-356 214.5,-362 214.5,-368 214.5,-368 214.5,-386 214.5,-386 214.5,-392 208.5,-398 202.5,-398"/>
+<text text-anchor="middle" x="166" y="-372.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Charter</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M165,-309C165,-309 53,-309 53,-309 47,-309 41,-303 41,-297 41,-297 41,-279 41,-279 41,-273 47,-267 53,-267 53,-267 165,-267 165,-267 171,-267 177,-273 177,-279 177,-279 177,-297 177,-297 177,-303 171,-309 165,-309"/>
+<text text-anchor="middle" x="109" y="-283.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Explore app</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M152.78,-355.82C145.01,-343.96 135.09,-328.82 126.66,-315.95"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="128.87,-314.23 122.15,-309.07 124.19,-317.29 128.87,-314.23"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M178,-220C178,-220 12,-220 12,-220 6,-220 0,-214 0,-208 0,-208 0,-190 0,-190 0,-184 6,-178 12,-178 12,-178 178,-178 178,-178 184,-178 190,-184 190,-190 190,-190 190,-208 190,-208 190,-214 184,-220 178,-220"/>
+<text text-anchor="middle" x="95" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Observe and vary</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M105.75,-266.82C103.9,-255.29 101.54,-240.66 99.51,-228.03"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="102.26,-227.52 98.23,-220.07 96.74,-228.41 102.26,-227.52"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M175.5,-131C175.5,-131 20.5,-131 20.5,-131 14.5,-131 8.5,-125 8.5,-119 8.5,-119 8.5,-101 8.5,-101 8.5,-95 14.5,-89 20.5,-89 20.5,-89 175.5,-89 175.5,-89 181.5,-89 187.5,-95 187.5,-101 187.5,-101 187.5,-119 187.5,-119 187.5,-125 181.5,-131 175.5,-131"/>
+<text text-anchor="middle" x="98" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Record evidence</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M95.7,-177.82C96.09,-166.4 96.59,-151.94 97.02,-139.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="99.83,-139.16 97.31,-131.07 94.23,-138.97 99.83,-139.16"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M265.5,-42C265.5,-42 66.5,-42 66.5,-42 60.5,-42 54.5,-36 54.5,-30 54.5,-30 54.5,-12 54.5,-12 54.5,-6 60.5,0 66.5,0 66.5,0 265.5,0 265.5,0 271.5,0 277.5,-6 277.5,-12 277.5,-12 277.5,-30 277.5,-30 277.5,-36 271.5,-42 265.5,-42"/>
+<text text-anchor="middle" x="166" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Debrief and follow up</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M113.77,-88.82C123.13,-76.85 135.1,-61.54 145.21,-48.59"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="147.59,-50.1 150.31,-42.07 143.18,-46.65 147.59,-50.1"/>
+</g>
+<!-- n4&#45;&gt;n0 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n0</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M179.96,-42.08C188.03,-54.88 197.46,-72.17 202,-89 227.48,-183.5 216.94,-214.35 192,-309 188.51,-322.26 183.22,-336.49 178.32,-348.41"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="175.7,-347.41 175.18,-355.87 180.87,-349.58 175.7,-347.41"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

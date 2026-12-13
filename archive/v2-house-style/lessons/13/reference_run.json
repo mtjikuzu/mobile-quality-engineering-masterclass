@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "exit_status": 0,
+    "stdout": "ready tick 1 fixed succeeds True condition tick 1\nready tick 6 fixed succeeds False condition tick 6\ncondition timeout: True\n",
+    "stderr": "",
+    "python": "3.13.5"
+  }
+]

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">How to Test Mobile Apps Under Poor Network Conditions</text><g transform="translate(777.38 155.00) scale(1.3026)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 512.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-512.2 255.2,-512.2 255.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M146.5,-487C146.5,-487 83.5,-487 83.5,-487 77.5,-487 71.5,-481 71.5,-475 71.5,-475 71.5,-457 71.5,-457 71.5,-451 77.5,-445 83.5,-445 83.5,-445 146.5,-445 146.5,-445 152.5,-445 158.5,-451 158.5,-457 158.5,-457 158.5,-475 158.5,-475 158.5,-481 152.5,-487 146.5,-487"/>
+<text text-anchor="middle" x="115" y="-461.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Online</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M183,-398C183,-398 47,-398 47,-398 41,-398 35,-392 35,-386 35,-386 35,-368 35,-368 35,-362 41,-356 47,-356 47,-356 183,-356 183,-356 189,-356 195,-362 195,-368 195,-368 195,-386 195,-386 195,-392 189,-398 183,-398"/>
+<text text-anchor="middle" x="115" y="-372.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Request starts</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M115,-444.82C115,-433.4 115,-418.94 115,-406.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="117.8,-406.07 115,-398.07 112.2,-406.07 117.8,-406.07"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M183.5,-309C183.5,-309 46.5,-309 46.5,-309 40.5,-309 34.5,-303 34.5,-297 34.5,-297 34.5,-279 34.5,-279 34.5,-273 40.5,-267 46.5,-267 46.5,-267 183.5,-267 183.5,-267 189.5,-267 195.5,-273 195.5,-279 195.5,-279 195.5,-297 195.5,-297 195.5,-303 189.5,-309 183.5,-309"/>
+<text text-anchor="middle" x="115" y="-283.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Network drops</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M115,-355.82C115,-344.4 115,-329.94 115,-317.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="117.8,-317.07 115,-309.07 112.2,-317.07 117.8,-317.07"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M218,-220C218,-220 12,-220 12,-220 6,-220 0,-214 0,-208 0,-208 0,-190 0,-190 0,-184 6,-178 12,-178 12,-178 218,-178 218,-178 224,-178 230,-184 230,-190 230,-190 230,-208 230,-208 230,-214 224,-220 218,-220"/>
+<text text-anchor="middle" x="115" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Show pending or error</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M115,-266.82C115,-255.4 115,-240.94 115,-228.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="117.8,-228.07 115,-220.07 112.2,-228.07 117.8,-228.07"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M164.5,-131C164.5,-131 65.5,-131 65.5,-131 59.5,-131 53.5,-125 53.5,-119 53.5,-119 53.5,-101 53.5,-101 53.5,-95 59.5,-89 65.5,-89 65.5,-89 164.5,-89 164.5,-89 170.5,-89 176.5,-95 176.5,-101 176.5,-101 176.5,-119 176.5,-119 176.5,-125 170.5,-131 164.5,-131"/>
+<text text-anchor="middle" x="115" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Reconnect</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M115,-177.82C115,-166.4 115,-151.94 115,-139.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="117.8,-139.07 115,-131.07 112.2,-139.07 117.8,-139.07"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M209,-42C209,-42 21,-42 21,-42 15,-42 9,-36 9,-30 9,-30 9,-12 9,-12 9,-6 15,0 21,0 21,0 209,0 209,0 215,0 221,-6 221,-12 221,-12 221,-30 221,-30 221,-36 215,-42 209,-42"/>
+<text text-anchor="middle" x="115" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Reconcile and verify</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M115,-88.82C115,-77.4 115,-62.94 115,-50.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="117.8,-50.07 115,-42.07 112.2,-50.07 117.8,-50.07"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

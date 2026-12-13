@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "baseline PASS\nrotation PASS\noffline recovery FAIL\nresume PASS\nmodel failures: 1\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

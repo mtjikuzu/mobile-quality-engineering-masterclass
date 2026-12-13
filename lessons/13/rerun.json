@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "ready tick 1 fixed succeeds True condition tick 1\nready tick 6 fixed succeeds False condition tick 6\ncondition timeout: True\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

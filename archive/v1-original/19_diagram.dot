@@ -1,0 +1,14 @@
+digraph G { graph [bgcolor="#101B30", rankdir=LR, pad="0.35", nodesep="0.42", ranksep="0.65", fontname="DejaVu Sans", dpi=150]; node [shape=box, style="rounded,filled", fillcolor="#203652", color="#57D9E8", fontcolor="white", fontname="DejaVu Sans", fontsize=18, margin="0.20,0.15"]; edge [color="#57D9E8", arrowsize=0.8, penwidth=2];
+n0 [label="Original locator fails"];
+n1 [label="Propose candidate"];
+n2 [label="Check semantic\nidentity"];
+n3 [label="Review evidence"];
+n4 [label="Approve code change"];
+n5 [label="Reject and fail"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+n3 -> n4;
+n2 -> n5;
+n3 -> n5;
+}

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">Understanding Mobile Device Fragmentation</text><g transform="translate(240.00 200.61) scale(2.0964)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 265.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-265.2 661.7,-265.2 661.7,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M399.5,-240C399.5,-240 253.5,-240 253.5,-240 247.5,-240 241.5,-234 241.5,-228 241.5,-228 241.5,-210 241.5,-210 241.5,-204 247.5,-198 253.5,-198 253.5,-198 399.5,-198 399.5,-198 405.5,-198 411.5,-204 411.5,-210 411.5,-210 411.5,-228 411.5,-228 411.5,-234 405.5,-240 399.5,-240"/>
+<text text-anchor="middle" x="326.5" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Same app build</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M133,-151C133,-151 12,-151 12,-151 6,-151 0,-145 0,-139 0,-139 0,-121 0,-121 0,-115 6,-109 12,-109 12,-109 133,-109 133,-109 139,-109 145,-115 145,-121 145,-121 145,-139 145,-139 145,-145 139,-151 133,-151"/>
+<text text-anchor="middle" x="72.5" y="-125.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Small screen</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M267.91,-197.93C229.45,-184.76 179.06,-167.5 139.09,-153.81"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="139.71,-151.06 131.24,-151.12 137.9,-156.36 139.71,-151.06"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M308,-151C308,-151 187,-151 187,-151 181,-151 175,-145 175,-139 175,-139 175,-121 175,-121 175,-115 181,-109 187,-109 187,-109 308,-109 308,-109 314,-109 320,-115 320,-121 320,-121 320,-139 320,-139 320,-145 314,-151 308,-151"/>
+<text text-anchor="middle" x="247.5" y="-125.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Large screen</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M308.18,-197.82C297.21,-185.74 283.15,-170.26 271.32,-157.24"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="273.17,-155.11 265.72,-151.07 269.03,-158.87 273.17,-155.11"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M448.5,-151C448.5,-151 362.5,-151 362.5,-151 356.5,-151 350.5,-145 350.5,-139 350.5,-139 350.5,-121 350.5,-121 350.5,-115 356.5,-109 362.5,-109 362.5,-109 448.5,-109 448.5,-109 454.5,-109 460.5,-115 460.5,-121 460.5,-121 460.5,-139 460.5,-139 460.5,-145 454.5,-151 448.5,-151"/>
+<text text-anchor="middle" x="405.5" y="-125.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Older OS</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M344.82,-197.82C355.79,-185.74 369.85,-170.26 381.68,-157.24"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="383.97,-158.87 387.28,-151.07 379.83,-155.11 383.97,-158.87"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M624.5,-151C624.5,-151 502.5,-151 502.5,-151 496.5,-151 490.5,-145 490.5,-139 490.5,-139 490.5,-121 490.5,-121 490.5,-115 496.5,-109 502.5,-109 502.5,-109 624.5,-109 624.5,-109 630.5,-109 636.5,-115 636.5,-121 636.5,-121 636.5,-139 636.5,-139 636.5,-145 630.5,-151 624.5,-151"/>
+<text text-anchor="middle" x="563.5" y="-125.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Low memory</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n0&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M381.17,-197.93C416.91,-184.81 463.68,-167.64 500.9,-153.98"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="502.15,-156.5 508.69,-151.12 500.22,-151.25 502.15,-156.5"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M407.5,-62C407.5,-62 245.5,-62 245.5,-62 239.5,-62 233.5,-56 233.5,-50 233.5,-50 233.5,-12 233.5,-12 233.5,-6 239.5,0 245.5,0 245.5,0 407.5,0 407.5,0 413.5,0 419.5,-6 419.5,-12 419.5,-12 419.5,-50 419.5,-50 419.5,-56 413.5,-62 407.5,-62"/>
+<text text-anchor="middle" x="326.5" y="-36.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Check layout and</text>
+<text text-anchor="middle" x="326.5" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">behavior</text>
+</g>
+<!-- n1&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n1&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M125.13,-108.9C158.37,-96.21 202.1,-79.51 240.32,-64.91"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="241.41,-67.49 247.88,-62.02 239.41,-62.26 241.41,-67.49"/>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n2&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M263.87,-108.9C273.43,-97.16 285.79,-81.99 296.99,-68.23"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="299.17,-69.99 302.05,-62.02 294.83,-66.46 299.17,-69.99"/>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge7" class="edge">
+<title>n3&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M389.13,-108.9C379.57,-97.16 367.21,-81.99 356.01,-68.23"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="358.17,-66.46 350.95,-62.02 353.83,-69.99 358.17,-66.46"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge8" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M514.39,-108.9C483.51,-96.26 442.91,-79.65 407.36,-65.09"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="408.32,-62.46 399.86,-62.02 406.2,-67.64 408.32,-62.46"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">Why Automated Tests Become Flaky and How to Fix Them</text><g transform="translate(739.98 155.00) scale(1.2558)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 532.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-532.2 325.2,-532.2 325.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M187,-507C187,-507 13,-507 13,-507 7,-507 1,-501 1,-495 1,-495 1,-477 1,-477 1,-471 7,-465 13,-465 13,-465 187,-465 187,-465 193,-465 199,-471 199,-477 199,-477 199,-495 199,-495 199,-501 193,-507 187,-507"/>
+<text text-anchor="middle" x="100" y="-481.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Intermittent failure</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M177.5,-418C177.5,-418 22.5,-418 22.5,-418 16.5,-418 10.5,-412 10.5,-406 10.5,-406 10.5,-388 10.5,-388 10.5,-382 16.5,-376 22.5,-376 22.5,-376 177.5,-376 177.5,-376 183.5,-376 189.5,-382 189.5,-388 189.5,-388 189.5,-406 189.5,-406 189.5,-412 183.5,-418 177.5,-418"/>
+<text text-anchor="middle" x="100" y="-392.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Collect evidence</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M100,-464.82C100,-453.4 100,-438.94 100,-426.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="102.8,-426.07 100,-418.07 97.2,-426.07 102.8,-426.07"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M167,-329C167,-329 33,-329 33,-329 27,-329 21,-323 21,-317 21,-317 21,-299 21,-299 21,-293 27,-287 33,-287 33,-287 167,-287 167,-287 173,-287 179,-293 179,-299 179,-299 179,-317 179,-317 179,-323 173,-329 167,-329"/>
+<text text-anchor="middle" x="100" y="-303.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Classify cause</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M100,-375.82C100,-364.4 100,-349.94 100,-337.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="102.8,-337.07 100,-329.07 97.2,-337.07 102.8,-337.07"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M165.5,-131C165.5,-131 34.5,-131 34.5,-131 28.5,-131 22.5,-125 22.5,-119 22.5,-119 22.5,-101 22.5,-101 22.5,-95 28.5,-89 34.5,-89 34.5,-89 165.5,-89 165.5,-89 171.5,-89 177.5,-95 177.5,-101 177.5,-101 177.5,-119 177.5,-119 177.5,-125 171.5,-131 165.5,-131"/>
+<text text-anchor="middle" x="100" y="-105.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Fix root cause</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M78.99,-286.8C67.73,-274.48 54.98,-257.73 49,-240 40.19,-213.89 40.19,-204.11 49,-178 54.05,-163.04 63.91,-148.78 73.63,-137.29"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="75.8,-139.06 78.99,-131.2 71.6,-135.36 75.8,-139.06"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M288,-240C288,-240 76,-240 76,-240 70,-240 64,-234 64,-228 64,-228 64,-190 64,-190 64,-184 70,-178 76,-178 76,-178 288,-178 288,-178 294,-178 300,-184 300,-190 300,-190 300,-228 300,-228 300,-234 294,-240 288,-240"/>
+<text text-anchor="middle" x="182" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Quarantine with owner</text>
+<text text-anchor="middle" x="182" y="-194.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">if needed</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M116.99,-286.9C126.92,-275.16 139.74,-259.99 151.37,-246.23"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="153.59,-247.94 156.62,-240.02 149.32,-244.32 153.59,-247.94"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M188,-42C188,-42 12,-42 12,-42 6,-42 0,-36 0,-30 0,-30 0,-12 0,-12 0,-6 6,0 12,0 12,0 188,0 188,0 194,0 200,-6 200,-12 200,-12 200,-30 200,-30 200,-36 194,-42 188,-42"/>
+<text text-anchor="middle" x="100" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Verify repeatability</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M100,-88.82C100,-77.4 100,-62.94 100,-50.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="102.8,-50.07 100,-42.07 97.2,-50.07 102.8,-50.07"/>
+</g>
+<!-- n5&#45;&gt;n3 -->
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n3</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M156.5,-177.84C145.53,-164.86 132.83,-149.83 122.25,-137.32"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="124.23,-135.32 116.93,-131.02 119.95,-138.94 124.23,-135.32"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>

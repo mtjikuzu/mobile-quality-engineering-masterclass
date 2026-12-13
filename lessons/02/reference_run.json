@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "exit_status": 0,
+    "stdout": "viewport 320 fixed fits False adaptive fits True\nviewport 400 fixed fits True adaptive fits True\n",
+    "stderr": "",
+    "python": "3.13.5"
+  }
+]

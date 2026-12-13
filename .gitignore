@@ -1,0 +1,11 @@
+**/.gradle/
+**/build/
+**/local.properties
+**/*.xcresult/
+**/*.xcodeproj/
+**/__pycache__/
+.env
+*.mp4
+*.mov
+qc_frames/
+.DS_Store

@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "background position 0\nreturn position 0\npreserved: False\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

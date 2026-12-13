@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python3 demo.py",
+    "stdout": "index 0: login ID matches: 1 login\nindex 0: promo ID matches: 1 login\n",
+    "stderr": "",
+    "exit_status": 0,
+    "matches_reference": true
+  }
+]

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#FAFAF7"/><text x="240" y="105" fill="#161616" font-family="DejaVu Sans" font-size="40" font-weight="bold">How to Build a Risk-Based Device Testing Matrix</text><g transform="translate(557.42 155.00) scale(1.8450)">
+<g id="graph0" class="graph" transform="scale(2.08 2.08) rotate(0) translate(25.2 354.2)">
+<title>G</title>
+<polygon fill="#fafaf7" stroke="transparent" points="-25.2,25.2 -25.2,-354.2 411.2,-354.2 411.2,25.2 -25.2,25.2"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M360,-329C360,-329 211,-329 211,-329 205,-329 199,-323 199,-317 199,-317 199,-299 199,-299 199,-293 205,-287 211,-287 211,-287 360,-287 360,-287 366,-287 372,-293 372,-299 372,-299 372,-317 372,-317 372,-323 366,-329 360,-329"/>
+<text text-anchor="middle" x="285.5" y="-303.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Usage analytics</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M374,-240C374,-240 197,-240 197,-240 191,-240 185,-234 185,-228 185,-228 185,-210 185,-210 185,-204 191,-198 197,-198 197,-198 374,-198 374,-198 380,-198 386,-204 386,-210 386,-210 386,-228 386,-228 386,-234 380,-240 374,-240"/>
+<text text-anchor="middle" x="285.5" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Rank combinations</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M285.5,-286.82C285.5,-275.4 285.5,-260.94 285.5,-248.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="288.3,-248.07 285.5,-240.07 282.7,-248.07 288.3,-248.07"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M151,-151C151,-151 40,-151 40,-151 34,-151 28,-145 28,-139 28,-139 28,-121 28,-121 28,-115 34,-109 40,-109 40,-109 151,-109 151,-109 157,-109 163,-115 163,-121 163,-121 163,-139 163,-139 163,-145 157,-151 151,-151"/>
+<text text-anchor="middle" x="95.5" y="-125.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Core matrix</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M241.43,-197.82C213.14,-184.86 176.28,-167.99 146.69,-154.44"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="147.77,-151.85 139.33,-151.07 145.44,-156.95 147.77,-151.85"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M365.5,-151C365.5,-151 205.5,-151 205.5,-151 199.5,-151 193.5,-145 193.5,-139 193.5,-139 193.5,-121 193.5,-121 193.5,-115 199.5,-109 205.5,-109 205.5,-109 365.5,-109 365.5,-109 371.5,-109 377.5,-115 377.5,-121 377.5,-121 377.5,-139 377.5,-139 377.5,-145 371.5,-151 365.5,-151"/>
+<text text-anchor="middle" x="285.5" y="-125.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Rotating long tail</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n4</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M285.5,-197.82C285.5,-186.4 285.5,-171.94 285.5,-159.39"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="288.3,-159.07 285.5,-151.07 282.7,-159.07 288.3,-159.07"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M280.5,-62C280.5,-62 100.5,-62 100.5,-62 94.5,-62 88.5,-56 88.5,-50 88.5,-50 88.5,-12 88.5,-12 88.5,-6 94.5,0 100.5,0 100.5,0 280.5,0 280.5,0 286.5,0 292.5,-6 292.5,-12 292.5,-12 292.5,-50 292.5,-50 292.5,-56 286.5,-62 280.5,-62"/>
+<text text-anchor="middle" x="190.5" y="-36.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Refresh each sprint</text>
+<text text-anchor="middle" x="190.5" y="-16.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">cycle</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M115.18,-108.9C126.79,-97.05 141.81,-81.72 155.38,-67.86"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="157.5,-69.7 161.1,-62.02 153.5,-65.78 157.5,-69.7"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eff6ff" stroke="#1d4ed8" d="M143,-240C143,-240 12,-240 12,-240 6,-240 0,-234 0,-228 0,-228 0,-210 0,-210 0,-204 6,-198 12,-198 12,-198 143,-198 143,-198 149,-198 155,-204 155,-210 155,-210 155,-228 155,-228 155,-234 149,-240 143,-240"/>
+<text text-anchor="middle" x="77.5" y="-214.6" font-family="DejaVu Sans" font-size="18.00" fill="#161616">Risk sentinels</text>
+</g>
+<!-- n3&#45;&gt;n2 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n2</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M81.67,-197.82C84.06,-186.29 87.09,-171.66 89.7,-159.03"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="92.47,-159.47 91.35,-151.07 86.98,-158.34 92.47,-159.47"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#1d4ed8" stroke-width="2" d="M265.82,-108.9C254.21,-97.05 239.19,-81.72 225.62,-67.86"/>
+<polygon fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" points="227.5,-65.78 219.9,-62.02 223.5,-69.7 227.5,-65.78"/>
+</g>
+</g>
+</g><text x="240" y="870" fill="#6D28D9" font-family="DejaVu Sans" font-size="27">Concept map | not measured evidence</text></svg>
