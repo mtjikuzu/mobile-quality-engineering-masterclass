@@ -1,0 +1,32 @@
+# Video files
+
+The finished lesson videos and the raw production files for this series are stored in a Google Drive folder:
+
+[Mobile Quality Engineering Masterclass](https://drive.google.com/drive/folders/1Ocl2deRjfv6Q4LxPKFedrZdrFOGp28fv)
+
+The main folder has one subfolder per lesson. Each lesson subfolder has two folders:
+
+- **Final** holds the finished video (MP4, 1920 x 1080), the captions (SRT and VTT) and any downloadable resources for that lesson.
+- **Raw** holds the source material used to make the video: voiceover takes, boards and slide frames, editor captures, emulator evidence, storyboards, teaching scripts, QC notes and build scripts. Most raw files are grouped into plain zip files with no password.
+
+## Lesson 01: Why Mobile Testing Is Different from Web Testing
+
+Folder: [01 Why Mobile Testing Differs](https://drive.google.com/drive/folders/1r1gGwjAidoqGPJt0aBIVJsk1jIgk1YK1)
+
+- [Final](https://drive.google.com/drive/folders/175PS7tEf91SC7nWMuS0c3tQC-uu4KrBA): the finished video `01-why-mobile-testing-differs-playable.mp4`, the captions `01-why-mobile-testing-differs.srt` and `01-why-mobile-testing-differs.vtt`, and the checklist resource `01-rotation-lab-checklist.md` and `01-rotation-lab-checklist.pdf`.
+- [Raw](https://drive.google.com/drive/folders/14wSzYWZa4P0SQsXDx2lpXT170qtmVu6Z):
+  - `raw-voice-part1-main.zip` to `raw-voice-part5-archive-v5.zip`: the per-paragraph voiceover takes and voice logs.
+  - `narration.wav` and `narration-raw.wav`, stored as byte pieces because each file is large. `raw-voice-README.txt` explains how to join them and gives their checksums.
+  - `raw-boards-and-frames.zip`: boards, slide HTML, slide layers and rendered segments.
+  - `raw-editor-captures.zip`: editor captures and the editor workspace files shown in them.
+  - `raw-emulator-evidence.zip`: emulator recordings, screenshots, logs and the feasibility checks.
+  - `raw-storyboard.zip`: storyboard boards, frames and contact sheets.
+  - `raw-scripts-and-qc.zip`: teaching scripts, review notes, QC.md, HANDOFF.md, QC frames and build scripts.
+
+## Lesson 02: Understanding Mobile Device Fragmentation
+
+Files will be added here.
+
+## Lesson 03: How to Build a Risk-Based Device Testing Matrix
+
+Files will be added here.
